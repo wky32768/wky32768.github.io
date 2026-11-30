@@ -2,29 +2,29 @@
   "bilibili": {
     "uid": "220871609",
     "url": "https://space.bilibili.com/220871609",
-    "follower": 1349,
-    "updated_at": "2026-11-23T13:08:51Z",
+    "follower": 1356,
+    "updated_at": "2026-11-30T13:57:04Z",
     "collection": {
       "season_id": "1560464",
       "url": "https://space.bilibili.com/220871609/lists/1560464?type=season",
       "videos": 25,
-      "views": 95049
+      "views": 95650
     },
     "featured": {
       "bvid": "BV18J3ezoEEj",
       "title": "语言杂谈共同体-挪威语",
-      "views": 1707
+      "views": 1709
     }
   },
   "scholar": {
     "id": "U_e6LikAAAAJ",
     "url": "https://scholar.google.com/citations?hl=en&user=U_e6LikAAAAJ",
-    "citations": 50,
-    "citations_5y": 50,
+    "citations": 52,
+    "citations_5y": 52,
     "h_index": 2,
     "h_index_5y": 2,
     "i10_index": 2,
     "i10_index_5y": 2,
-    "updated_at": "2026-11-16T11:42:34Z"
+    "updated_at": "2026-11-30T13:58:51Z"
   }
 }
