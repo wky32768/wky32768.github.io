@@ -26,6 +26,7 @@ OUT = ROOT / "assets" / "stats.json"
 BILIBILI_UID = os.environ.get("BILIBILI_UID", "220871609")
 BILIBILI_SEASON_ID = os.environ.get("BILIBILI_SEASON_ID", "1560464")
 BILIBILI_FEATURED_BVID = os.environ.get("BILIBILI_FEATURED_BVID", "BV18J3ezoEEj")
+BILIBILI_TEYVAT_SEASON_ID = os.environ.get("BILIBILI_TEYVAT_SEASON_ID", "9380015")
 SCHOLAR_ID = os.environ.get("SCHOLAR_ID", "U_e6LikAAAAJ")
 
 UA = (
@@ -81,6 +82,43 @@ def warm_up():
         log(f"  bilibili warm-up failed (continuing): {exc!r}")
 
 
+def fetch_bilibili_season(space, season_id, featured_bvid=None):
+    """Fetch aggregate video/view counts for one Bilibili season (collection)."""
+    videos, views, featured = 0, 0, None
+    page = 1
+    while True:
+        data = get_json(
+            "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list"
+            f"?mid={BILIBILI_UID}&season_id={season_id}"
+            f"&sort_reverse=false&page_num={page}&page_size=30",
+            referer=space,
+        )
+        archives = data.get("archives") or []
+        for item in archives:
+            videos += 1
+            views += int(item["stat"]["view"])
+            if featured_bvid and item.get("bvid") == featured_bvid:
+                featured = {
+                    "bvid": item["bvid"],
+                    "title": item.get("title", ""),
+                    "views": int(item["stat"]["view"]),
+                }
+        meta = data.get("page") or {}
+        total = int(meta.get("total", videos))
+        if videos >= total or not archives:
+            break
+        page += 1
+        time.sleep(1)
+
+    collection = {
+        "season_id": season_id,
+        "url": f"{space}/lists/{season_id}?type=season",
+        "videos": videos,
+        "views": views,
+    }
+    return collection, featured
+
+
 def fetch_bilibili():
     warm_up()
     space = f"https://space.bilibili.com/{BILIBILI_UID}"
@@ -95,42 +133,27 @@ def fetch_bilibili():
         "updated_at": now(),
     }
 
-    # Season (collection) archives: 30 per page is the accepted maximum.
-    videos, views, featured = 0, 0, None
-    page = 1
-    while True:
-        data = get_json(
-            "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list"
-            f"?mid={BILIBILI_UID}&season_id={BILIBILI_SEASON_ID}"
-            f"&sort_reverse=false&page_num={page}&page_size=30",
-            referer=space,
-        )
-        archives = data.get("archives") or []
-        for item in archives:
-            videos += 1
-            views += int(item["stat"]["view"])
-            if item.get("bvid") == BILIBILI_FEATURED_BVID:
-                featured = {
-                    "bvid": item["bvid"],
-                    "title": item.get("title", ""),
-                    "views": int(item["stat"]["view"]),
-                }
-        meta = data.get("page") or {}
-        total = int(meta.get("total", videos))
-        if videos >= total or not archives:
-            break
-        page += 1
-        time.sleep(1)
-
-    result["collection"] = {
-        "season_id": BILIBILI_SEASON_ID,
-        "url": f"{space}/lists/{BILIBILI_SEASON_ID}?type=season",
-        "videos": videos,
-        "views": views,
-    }
+    collection, featured = fetch_bilibili_season(
+        space, BILIBILI_SEASON_ID, featured_bvid=BILIBILI_FEATURED_BVID
+    )
+    result["collection"] = collection
     if featured:
         result["featured"] = featured
-    log(f"  bilibili: {result['follower']} followers, {videos} videos, {views} views")
+
+    if BILIBILI_TEYVAT_SEASON_ID:
+        time.sleep(1)
+        teyvat, _ = fetch_bilibili_season(space, BILIBILI_TEYVAT_SEASON_ID)
+        result["teyvat"] = teyvat
+        log(
+            f"  bilibili: {result['follower']} followers, "
+            f"main={collection['videos']}v/{collection['views']} views, "
+            f"teyvat={teyvat['videos']}v/{teyvat['views']} views"
+        )
+    else:
+        log(
+            f"  bilibili: {result['follower']} followers, "
+            f"{collection['videos']} videos, {collection['views']} views"
+        )
     return result
 
 

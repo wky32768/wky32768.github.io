@@ -1,112 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="A degraded human posture restored to a clean pose by an adaptive diffusion model">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Overview of Patent CN202311293866.1: restoring degraded human posture scenes via an adaptive network enhanced diffusion model">
   <defs>
-    <linearGradient id="bgP" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgPT" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FDF8F3"/>
-      <stop offset="1" stop-color="#F1E7DA"/>
+      <stop offset="1" stop-color="#F2E7DA"/>
     </linearGradient>
-    <linearGradient id="burgP" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#A63446"/>
-      <stop offset="1" stop-color="#8B2635"/>
-    </linearGradient>
+    <filter id="shPT" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#6B5844" flood-opacity="0.11"/>
+    </filter>
+    <marker id="arrPT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B2635"/>
+    </marker>
+    <marker id="arrPTs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#5B6D5E"/>
+    </marker>
   </defs>
 
-  <rect width="1200" height="420" rx="20" fill="url(#bgP)"/>
-  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="2"/>
+  <rect width="1200" height="420" rx="20" fill="url(#bgPT)"/>
+  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="1.8"/>
+  <circle cx="48" cy="48" r="88" fill="#8B2635" opacity="0.03"/>
+  <circle cx="1152" cy="382" r="98" fill="#6B7B6E" opacity="0.04"/>
 
-  <!-- ===== LEFT: degraded posture (noisy, broken) ===== -->
-  <g transform="translate(300,86)">
-    <!-- noise specks -->
-    <g fill="#6B7B6E" opacity="0.35">
-      <circle cx="-80" cy="40" r="3"/>
-      <circle cx="90" cy="70" r="4"/>
-      <circle cx="-95" cy="150" r="3"/>
-      <circle cx="80" cy="200" r="3"/>
-      <circle cx="-40" cy="255" r="4"/>
-      <circle cx="62" cy="24" r="3"/>
-      <circle cx="20" cy="270" r="3"/>
-      <circle cx="-70" cy="212" r="3"/>
+  <!-- PANEL 1: Degraded / Occluded Posture Scene -->
+  <g>
+    <rect x="34" y="30" width="322" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shPT)"/>
+    <text x="56" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">01 · INPUT</text>
+    <text x="56" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Degraded Pose Scene</text>
+
+    <!-- Scene frame -->
+    <rect x="56" y="102" width="278" height="214" rx="12" fill="#F5EDE4" stroke="#DDD0C0" stroke-width="1.3"/>
+    <!-- Noise specks -->
+    <g fill="#8B7A66" opacity="0.22">
+      <rect x="74" y="122" width="34" height="20" rx="4"/>
+      <rect x="242" y="132" width="66" height="28" rx="4"/>
+      <rect x="82" y="246" width="52" height="36" rx="4"/>
+      <circle cx="132" cy="146" r="4"/>
+      <circle cx="236" cy="212" r="5"/>
+      <circle cx="272" cy="252" r="4"/>
     </g>
-    <g fill="#C9A227" opacity="0.45">
-      <circle cx="-58" cy="92" r="3"/>
-      <circle cx="72" cy="140" r="3"/>
-      <circle cx="-28" cy="-14" r="3"/>
+    <!-- Broken / occluded pose skeleton -->
+    <g stroke="#8B2635" stroke-width="3.2" stroke-linecap="round" fill="none">
+      <circle cx="195" cy="144" r="14" stroke-dasharray="4 3"/>
+      <line x1="195" y1="158" x2="195" y2="218"/>
+      <line x1="195" y1="176" x2="154" y2="200"/>
+      <line x1="195" y1="176" x2="236" y2="196" stroke-dasharray="4 4" opacity="0.45"/>
+      <line x1="195" y1="218" x2="168" y2="274"/>
+      <line x1="195" y1="218" x2="224" y2="274" stroke-dasharray="4 4" opacity="0.45"/>
     </g>
-    <!-- broken bones (dashed, faded) -->
-    <g stroke="#9AA79C" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 8" fill="none">
-      <line x1="-40" y1="45" x2="40" y2="45"/>
-      <line x1="-40" y1="45" x2="-60" y2="95"/>
-      <line x1="-60" y1="95" x2="-70" y2="145"/>
-      <line x1="40" y1="45" x2="60" y2="95"/>
-      <line x1="60" y1="95" x2="70" y2="145"/>
-      <line x1="0" y1="30" x2="0" y2="120"/>
-      <line x1="-28" y1="125" x2="28" y2="125"/>
-      <line x1="-28" y1="125" x2="-32" y2="185"/>
-      <line x1="-32" y1="185" x2="-34" y2="240"/>
-      <line x1="28" y1="125" x2="32" y2="185"/>
-      <line x1="32" y1="185" x2="34" y2="240"/>
-    </g>
-    <!-- head -->
-    <circle cx="0" cy="0" r="18" fill="none" stroke="#9AA79C" stroke-width="5" stroke-dasharray="5 7"/>
-    <!-- faded joints -->
-    <g fill="#fff" stroke="#9AA79C" stroke-width="3">
-      <circle cx="-40" cy="45" r="6"/>
-      <circle cx="40" cy="45" r="6"/>
-      <circle cx="-70" cy="145" r="6"/>
-      <circle cx="70" cy="145" r="6"/>
-      <circle cx="0" cy="120" r="6"/>
-      <circle cx="-34" cy="240" r="6"/>
-      <circle cx="34" cy="240" r="6"/>
-    </g>
-    <text x="0" y="288" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="600" fill="#5A6B5E" text-anchor="middle">degraded</text>
+    <!-- Occlusion mask patch -->
+    <rect x="206" y="176" width="58" height="82" rx="6" fill="#E8C9CE" fill-opacity="0.72" stroke="#8B2635" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="235" y="220" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" text-anchor="middle">Noise /</text>
+    <text x="235" y="234" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" text-anchor="middle">Mask</text>
+
+    <text x="195" y="346" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#5A5A5A" text-anchor="middle">Occluded limbs &amp; corrupted background</text>
+    <text x="195" y="366" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">Missing geometric &amp; scene cues</text>
   </g>
 
-  <!-- ===== flow arrow with diffusion label ===== -->
-  <text x="600" y="180" font-family="'Source Sans 3', sans-serif" font-size="16" font-weight="600" fill="#9A8420" text-anchor="middle">diffusion</text>
-  <g stroke="#8B2635" stroke-width="5" stroke-linecap="round" fill="none">
-    <line x1="555" y1="210" x2="645" y2="210"/>
-    <polyline points="627,194 647,210 627,226"/>
+  <line x1="362" y1="210" x2="384" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrPT)"/>
+
+  <!-- PANEL 2: Adaptive Network Enhanced Diffusion -->
+  <g>
+    <rect x="392" y="30" width="424" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shPT)"/>
+    <text x="414" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">02 · METHOD</text>
+    <text x="414" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Adaptive-Enhanced Diffusion</text>
+
+    <!-- Denoising chain top track -->
+    <rect x="414" y="104" width="380" height="106" rx="12" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1.3"/>
+    <text x="430" y="126" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B7A66" letter-spacing="0.8">REVERSE DENOISING DIFFUSION</text>
+
+    <rect x="432" y="142" width="78" height="48" rx="9" fill="#E8D8CC" stroke="#CBB8A6" stroke-width="1.2"/>
+    <text x="471" y="170" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#5A5A5A" text-anchor="middle">x_T</text>
+
+    <line x1="514" y1="166" x2="554" y2="166" stroke="#8B2635" stroke-width="2" marker-end="url(#arrPT)"/>
+
+    <rect x="562" y="142" width="84" height="48" rx="9" fill="#F8ECEE" stroke="#8B2635" stroke-width="1.6"/>
+    <text x="604" y="170" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#8B2635" text-anchor="middle">U-Net ε_θ</text>
+
+    <line x1="650" y1="166" x2="690" y2="166" stroke="#5B6D5E" stroke-width="2" marker-end="url(#arrPTs)"/>
+
+    <rect x="698" y="142" width="78" height="48" rx="9" fill="#EEF2EE" stroke="#5B6D5E" stroke-width="1.5"/>
+    <text x="737" y="170" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#536556" text-anchor="middle">x_0</text>
+
+    <!-- Upward conditioning injection arrow -->
+    <line x1="604" y1="244" x2="604" y2="196" stroke="#5B6D5E" stroke-width="2.2" marker-end="url(#arrPTs)"/>
+
+    <!-- Adaptive Network branch -->
+    <rect x="414" y="246" width="380" height="106" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.4"/>
+    <text x="430" y="270" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556" letter-spacing="0.8">ADAPTIVE ENHANCEMENT NETWORK</text>
+
+    <rect x="430" y="284" width="164" height="50" rx="9" fill="#FFFFFF" stroke="#CBD6CD" stroke-width="1.2"/>
+    <text x="512" y="306" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2C2C2C" text-anchor="middle">Posture Prior</text>
+    <text x="512" y="324" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#6E6259" text-anchor="middle">Anatomical joint constraints</text>
+
+    <rect x="612" y="284" width="164" height="50" rx="9" fill="#FFFFFF" stroke="#CBD6CD" stroke-width="1.2"/>
+    <text x="694" y="306" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2C2C2C" text-anchor="middle">Scene Context</text>
+    <text x="694" y="324" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#6E6259" text-anchor="middle">Adaptive feature guidance</text>
+
+    <text x="604" y="374" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259" text-anchor="middle">Multi-scale conditioning guides each denoising step</text>
   </g>
 
-  <!-- ===== RIGHT: restored posture (clean) ===== -->
-  <g transform="translate(900,86)">
-    <!-- bones -->
-    <g stroke="#6B7B6E" stroke-width="6" stroke-linecap="round" fill="none">
-      <line x1="0" y1="18" x2="0" y2="30"/>
-      <line x1="0" y1="30" x2="-40" y2="45"/>
-      <line x1="0" y1="30" x2="40" y2="45"/>
-      <line x1="-40" y1="45" x2="40" y2="45"/>
-      <line x1="-40" y1="45" x2="-60" y2="95"/>
-      <line x1="-60" y1="95" x2="-70" y2="145"/>
-      <line x1="40" y1="45" x2="60" y2="95"/>
-      <line x1="60" y1="95" x2="70" y2="145"/>
-      <line x1="0" y1="30" x2="0" y2="120"/>
-      <line x1="0" y1="120" x2="-28" y2="125"/>
-      <line x1="0" y1="120" x2="28" y2="125"/>
-      <line x1="-28" y1="125" x2="28" y2="125"/>
-      <line x1="-28" y1="125" x2="-32" y2="185"/>
-      <line x1="-32" y1="185" x2="-34" y2="240"/>
-      <line x1="28" y1="125" x2="32" y2="185"/>
-      <line x1="32" y1="185" x2="34" y2="240"/>
+  <line x1="822" y1="210" x2="844" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrPT)"/>
+
+  <!-- PANEL 3: Restored Posture Scene -->
+  <g>
+    <rect x="852" y="30" width="314" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shPT)"/>
+    <text x="874" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#536556" letter-spacing="1.6">03 · RESTORED</text>
+    <text x="874" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Clean Pose &amp; Scene</text>
+
+    <!-- Restored scene box -->
+    <rect x="874" y="102" width="270" height="214" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.4"/>
+    <!-- Clean horizon / floor cue -->
+    <line x1="894" y1="286" x2="1124" y2="286" stroke="#CBD6CD" stroke-width="1.6"/>
+    <!-- Crisp complete human posture skeleton -->
+    <g stroke="#536556" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="1009" cy="144" r="14" fill="#FFFFFF"/>
+      <line x1="1009" y1="158" x2="1009" y2="218"/>
+      <polyline points="1009,176 968,196 952,216"/>
+      <polyline points="1009,176 1050,192 1066,174"/>
+      <polyline points="1009,218 982,250 974,284"/>
+      <polyline points="1009,218 1036,248 1044,284"/>
     </g>
-    <!-- head -->
-    <circle cx="0" cy="0" r="18" fill="url(#burgP)"/>
-    <!-- joints -->
-    <g fill="#fff" stroke="#8B2635" stroke-width="4">
-      <circle cx="0" cy="30" r="7"/>
-      <circle cx="-40" cy="45" r="7"/>
-      <circle cx="40" cy="45" r="7"/>
-      <circle cx="-60" cy="95" r="7"/>
-      <circle cx="60" cy="95" r="7"/>
-      <circle cx="-70" cy="145" r="7"/>
-      <circle cx="70" cy="145" r="7"/>
-      <circle cx="0" cy="120" r="7"/>
-      <circle cx="-28" cy="125" r="7"/>
-      <circle cx="28" cy="125" r="7"/>
-      <circle cx="-32" cy="185" r="7"/>
-      <circle cx="32" cy="185" r="7"/>
-      <circle cx="-34" cy="240" r="7"/>
-      <circle cx="34" cy="240" r="7"/>
+    <!-- Joint highlight dots -->
+    <g fill="#8B2635">
+      <circle cx="1009" cy="176" r="4"/>
+      <circle cx="1009" cy="218" r="4"/>
+      <circle cx="968" cy="196" r="3.5"/>
+      <circle cx="1050" cy="192" r="3.5"/>
+      <circle cx="982" cy="250" r="3.5"/>
+      <circle cx="1036" cy="248" r="3.5"/>
     </g>
-    <text x="0" y="288" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="600" fill="#8B2635" text-anchor="middle">restored</text>
+
+    <!-- Patent grant pill -->
+    <rect x="898" y="332" width="222" height="32" rx="16" fill="#FBF5E2" stroke="#E5D399" stroke-width="1.2"/>
+    <text x="1009" y="352" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8E6E14" text-anchor="middle">CN202311293866.1 · Granted 2024</text>
   </g>
 </svg>

@@ -16,24 +16,21 @@
     <meta property="og:url" content="https://wky32768.github.io/publications.html">
     <meta property="og:title" content="Publications - Keyi Wang (王可逸)">
     <meta property="og:description" content="Papers on LLM reasoning, evaluation, instruction following, and agents.">
-
-    <meta property="og:image" content="https://wky32768.github.io/assets/keyiwang.jpg">
+    <meta property="og:image" content="https://wky32768.github.io/assets/og-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://wky32768.github.io/assets/keyiwang.jpg">
+    <meta name="twitter:image" content="https://wky32768.github.io/assets/og-card.png">
 
     <link rel="canonical" href="https://wky32768.github.io/publications.html">
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <link rel="stylesheet" href="assets/styles-optimized.css?v=6ea0818f38">
-
-    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
-
-
     <link rel="stylesheet" href="assets/vendor/fonts.css">
+    <link rel="stylesheet" href="assets/styles-optimized.css?v=20261211">
     <script>
-        var pageLastModified = 'November 9, 2026';
+        var pageLastModified = 'December 11, 2026';
         (function () {
             try {
                 var t = localStorage.getItem('theme');
@@ -42,18 +39,50 @@
             } catch (e) {}
         })();
     </script>
-    <link rel="stylesheet" href="assets/site-refinements.css?v=f27e71d617">
 </head>
 
 <body class="academic-publications">
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <div id="header-container"></div>
-    <div id="nav-container"></div>
+    <!-- component:header -->
+    <header role="banner">
+        <p class="site-title"><a href="index.html">Keyi Wang (王可逸)</a></p>
+        <p class="site-subtitle">M.Sc. Student · Fudan University</p>
+    </header>
+    <!-- /component:header -->
+    <!-- component:nav -->
+    <nav role="navigation" aria-label="Main navigation">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navSection" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-section" id="navSection" aria-label="Navigation menu">
+            <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> About</a>
+            <a href="publications.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Publications</a>
+            <a href="internship.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Experience</a>
+            <details class="nav-dropdown">
+                <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> CV <svg class="icon icon-caret" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+                <div class="nav-dropdown-menu">
+                    <a href="assets/CV_Chinese.pdf" target="_blank" rel="noopener noreferrer">CV 中文 (PDF)</a>
+                    <a href="assets/CV_English.pdf" target="_blank" rel="noopener noreferrer">CV English (PDF)</a>
+                </div>
+            </details>
+            <a href="education.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Education</a>
+            <a href="awards.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg> Awards</a>
+            <a href="friends.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Friends</a>
+            <a href="interests.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Interests</a>
+        </div>
+    </nav>
+    <!-- /component:nav -->
 
     <main id="main-content">
         <section id="publications" aria-labelledby="publications-heading">
-            <h2 id="publications-heading">Publications</h2>
+            <h1 id="publications-heading" class="page-heading">Publications</h1>
 
             <!-- Numbers are the last-known snapshot; assets/stats.js replaces them when it loads. -->
             <div class="stat-strip" data-stat-requires="scholar.citations" aria-label="Google Scholar metrics">
@@ -70,7 +99,7 @@
                     <span class="stat-label">i10-index</span>
                 </span>
                 <p class="stat-note">
-                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
                     Google Scholar · updated <span data-stat-date="scholar.updated_at">9 Nov 2026</span>
                 </p>
             </div>
@@ -78,26 +107,33 @@
             <div class="publications-container">
                 <article class="publication-card" id="pub-knowing-but-not-doing">
                     <div class="publication-image">
-                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-knowing-but-not-doing.svg?v=20261109b" alt="Recognizing discourse constraints versus following them during generation" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <i class="fas fa-expand" aria-hidden="true"></i></span></button>
+                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-knowing-but-not-doing.svg?v=20261211b" alt="Overview of Knowing but Not Doing (Findings of EMNLP 2026): discourse constraints, recognition-adherence gap, and structural objective alignment" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
                     </div>
                     <div class="publication-content">
                         <span class="publication-type">Conference Paper</span>
-                        <h3 class="publication-title">Knowing but Not Doing: Discourse-level Constraints Adherence of Large Language Models</h3>
+                        <h2 class="publication-title"><a href="https://aclanthology.org/2026.findings-emnlp.1083/" target="_blank" rel="noopener noreferrer">Knowing but Not Doing: Discourse-level Constraints Adherence of Large Language Models</a></h2>
                         <p class="authors">Zhonghua Hong, Sihang Jiang, <strong>Keyi Wang</strong>, Xiaojun Meng, Jiansheng Wei, Jiaqing Liang, Yanghua Xiao</p>
+                        <p class="pub-summary">Examines the gap between recognizing discourse-level constraints and consistently adhering to them during LLM generation.</p>
                         <div class="venue-row">
-                            <span class="venue-badge"><i class="fas fa-calendar-day" aria-hidden="true"></i> Findings of EMNLP 2026</span>
+                            <span class="venue-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Findings of EMNLP 2026</span>
                             <span class="ccf-badge">CCF-B</span>
                         </div>
                         <p class="publication-meta">Budapest, Hungary · October 2026</p>
                         <div class="publication-links">
-                            <a class="pub-link" href="https://aclanthology.org/2026.findings-emnlp.1083/" target="_blank" rel="noopener noreferrer">Paper</a>
-                            <a class="pub-link" href="https://aclanthology.org/2026.findings-emnlp.1083.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
-                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-knowing-but-not-doing">BibTeX</button>
+                            <a class="pub-link" href="https://aclanthology.org/2026.findings-emnlp.1083/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> Paper</a>
+                            <a class="pub-link" href="https://aclanthology.org/2026.findings-emnlp.1083.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> PDF</a>
+                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-knowing-but-not-doing"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg> BibTeX</button>
                         </div>
                     </div>
-                                    <div class="citation-panel" id="citation-knowing-but-not-doing" hidden>
-                        <div class="citation-toolbar"><span>BibTeX citation</span><button class="citation-copy" type="button"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
-                        <pre tabindex="0"><code>@inproceedings{hong-etal-2026-knowing,
+                    <div class="citation-panel" id="citation-knowing-but-not-doing" hidden>
+                        <div class="citation-toolbar">
+                            <span>BibTeX citation</span>
+                            <div class="citation-actions">
+                                <a class="citation-download" href="assets/citations/knowing-but-not-doing.bib" download>Download .bib</a>
+                                <button class="citation-copy" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button>
+                            </div>
+                        </div>
+                        <pre tabindex="0"><code><!-- bibtex:knowing-but-not-doing -->@inproceedings{hong-etal-2026-knowing,
     title = &quot;Knowing but Not Doing: Discourse-level Constraints Adherence of Large Language Models&quot;,
     author = &quot;Hong, Zhonghua  and
       Jiang, Sihang  and
@@ -120,36 +156,42 @@
     pages = &quot;22934--22949&quot;,
     ISBN = &quot;979-8-89176-462-0&quot;
 }
-
-</code></pre>
+<!-- /bibtex:knowing-but-not-doing --></code></pre>
                         <p class="citation-feedback" role="status" aria-live="polite"></p>
                     </div>
                 </article>
+
                 <article class="publication-card" id="pub-immediate-inference">
                     <div class="publication-image">
-                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-immediate-inference.svg?v=6f38a38f34" alt="The traditional square of opposition diagram from term logic" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <i class="fas fa-expand" aria-hidden="true"></i></span></button>
+                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-immediate-inference.svg?v=20261211b" alt="Overview of Immediate Inference (ACL 2026 Oral): Square of Opposition, operator grounding gap, and foundational impact on reasoning" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
                     </div>
                     <div class="publication-content">
                         <span class="publication-type">Conference Paper</span>
-                        <h3 class="publication-title">Immediate Inference: The Missing Foundation in Large Language Model Logical Reasoning</h3>
+                        <h2 class="publication-title"><a href="https://aclanthology.org/2026.acl-long.808/" target="_blank" rel="noopener noreferrer">Immediate Inference: The Missing Foundation in Large Language Model Logical Reasoning</a></h2>
                         <p class="authors">Sihang Jiang, Zhiyu Lu, <strong>Keyi Wang</strong>, Jiaqing Liang, Yanghua Xiao, Xiaojun Meng, Jiansheng Wei</p>
+                        <p class="pub-summary">Evaluates foundational logical inference and its role in broader LLM reasoning.</p>
                         <div class="venue-row">
-                            <span class="venue-badge venue-acl"><i class="fas fa-calendar-day" aria-hidden="true"></i> ACL 2026 Main</span>
-                            <span class="oral-badge"><i class="fas fa-microphone" aria-hidden="true"></i> Oral</span>
+                            <span class="venue-badge venue-acl"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> ACL 2026 Main</span>
+                            <span class="oral-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg> Oral</span>
                             <span class="ccf-badge">CCF-A</span>
                         </div>
                         <p class="publication-meta">San Diego, CA · July 5–7, 2026</p>
                         <div class="publication-links">
-                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.808/" target="_blank" rel="noopener noreferrer">Paper</a>
-                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.808.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
-
-                            <a class="pub-link" href="https://github.com/michaellu5475/IIBench" target="_blank" rel="noopener noreferrer">Dataset</a>
-                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-immediate-inference">BibTeX</button>
+                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.808/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> Paper</a>
+                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.808.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> PDF</a>
+                            <a class="pub-link" href="https://github.com/michaellu5475/IIBench" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg> Dataset</a>
+                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-immediate-inference"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg> BibTeX</button>
                         </div>
                     </div>
-                                    <div class="citation-panel" id="citation-immediate-inference" hidden>
-                        <div class="citation-toolbar"><span>BibTeX citation</span><button class="citation-copy" type="button"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
-                        <pre tabindex="0"><code>@inproceedings{jiang-etal-2026-immediate,
+                    <div class="citation-panel" id="citation-immediate-inference" hidden>
+                        <div class="citation-toolbar">
+                            <span>BibTeX citation</span>
+                            <div class="citation-actions">
+                                <a class="citation-download" href="assets/citations/immediate-inference.bib" download>Download .bib</a>
+                                <button class="citation-copy" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button>
+                            </div>
+                        </div>
+                        <pre tabindex="0"><code><!-- bibtex:immediate-inference -->@inproceedings{jiang-etal-2026-immediate,
     title = &quot;Immediate Inference: The Missing Foundation in Large Language Model Logical Reasoning&quot;,
     author = &quot;Jiang, Sihang  and
       Lu, Zhiyu  and
@@ -172,34 +214,40 @@
     pages = &quot;17766--17799&quot;,
     ISBN = &quot;979-8-89176-390-6&quot;
 }
-
-</code></pre>
+<!-- /bibtex:immediate-inference --></code></pre>
                         <p class="citation-feedback" role="status" aria-live="polite"></p>
                     </div>
                 </article>
+
                 <article class="publication-card" id="pub-inslogicbench">
                     <div class="publication-image">
-                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-inslogicbench.svg?v=402e5eac4a" alt="Argumentation graph flowing into a claim adjudication verdict" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <i class="fas fa-expand" aria-hidden="true"></i></span></button>
+                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-inslogicbench.svg?v=20261211b" alt="Overview of InsLogicBench (ACL 2026 Main): Nested Toulmin Model, LLM stress evaluation, and decision versus justification gap" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
                     </div>
                     <div class="publication-content">
                         <span class="publication-type">Conference Paper</span>
-                        <h3 class="publication-title">InsLogicBench: An Argumentation Logic Grounded Benchmark for Complex Insurance Claims Adjudication</h3>
+                        <h2 class="publication-title"><a href="https://aclanthology.org/2026.acl-long.1035/" target="_blank" rel="noopener noreferrer">InsLogicBench: An Argumentation Logic Grounded Benchmark for Complex Insurance Claims Adjudication</a></h2>
                         <p class="authors">Jin Liu, Yunpeng Liu, <strong>Keyi Wang</strong>, Jie Shi, Xiao Xu, Wenkang Huang, Xingzhong Xu, Xin Liang, Yanghua Xiao</p>
+                        <p class="pub-summary">Benchmarks decisions and their logical justifications in complex insurance claims.</p>
                         <div class="venue-row">
-                            <span class="venue-badge venue-acl"><i class="fas fa-calendar-day" aria-hidden="true"></i> ACL 2026 Main</span>
+                            <span class="venue-badge venue-acl"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> ACL 2026 Main</span>
                             <span class="ccf-badge">CCF-A</span>
                         </div>
                         <p class="publication-meta">San Diego, CA · July 5–7, 2026</p>
                         <div class="publication-links">
-                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.1035/" target="_blank" rel="noopener noreferrer">Paper</a>
-                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.1035.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
-
-                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-inslogicbench">BibTeX</button>
+                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.1035/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> Paper</a>
+                            <a class="pub-link" href="https://aclanthology.org/2026.acl-long.1035.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> PDF</a>
+                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-inslogicbench"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg> BibTeX</button>
                         </div>
                     </div>
-                                    <div class="citation-panel" id="citation-inslogicbench" hidden>
-                        <div class="citation-toolbar"><span>BibTeX citation</span><button class="citation-copy" type="button"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
-                        <pre tabindex="0"><code>@inproceedings{liu-etal-2026-inslogicbench,
+                    <div class="citation-panel" id="citation-inslogicbench" hidden>
+                        <div class="citation-toolbar">
+                            <span>BibTeX citation</span>
+                            <div class="citation-actions">
+                                <a class="citation-download" href="assets/citations/inslogicbench.bib" download>Download .bib</a>
+                                <button class="citation-copy" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button>
+                            </div>
+                        </div>
+                        <pre tabindex="0"><code><!-- bibtex:inslogicbench -->@inproceedings{liu-etal-2026-inslogicbench,
     title = &quot;{I}ns{L}ogic{B}ench: An Argumentation Logic Grounded Benchmark for Complex Insurance Claims Adjudication&quot;,
     author = &quot;Liu, Jin  and
       Liu, Yunpeng  and
@@ -224,38 +272,44 @@
     pages = &quot;22592--22619&quot;,
     ISBN = &quot;979-8-89176-390-6&quot;
 }
-
-</code></pre>
+<!-- /bibtex:inslogicbench --></code></pre>
                         <p class="citation-feedback" role="status" aria-live="polite"></p>
                     </div>
                 </article>
+
                 <article class="publication-card" id="pub-measuring-the-unmeasurable">
                     <div class="publication-image">
-                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-aaai-cognitive.svg" alt="An iceberg of latent cognitive capability, its hidden depth quantified on a measuring gauge" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <i class="fas fa-expand" aria-hidden="true"></i></span></button>
+                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-aaai-cognitive.svg?v=20261211b" alt="Overview of Measuring the Unmeasurable (AAAI 2026): coarse surface eval limits, CogEval latent cognitive radar profiling, and high-stakes domain reliability" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
                     </div>
                     <div class="publication-content">
                         <span class="publication-type">Conference Paper</span>
-                        <h3 class="publication-title">Measuring the Unmeasurable: Unveiling Latent Cognitive Capabilities of LLM</h3>
-                        <p class="authors">Cui Danxin, Sihang Jiang, <strong>Keyi Wang</strong>, Zhiyi Duan, Yanghua Xiao, Bi Yude, Jiaqing Liang, Minggui He, Shimin Tao, Yilun Liu</p>
+                        <h2 class="publication-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40302" target="_blank" rel="noopener noreferrer">Measuring the Unmeasurable: Unveiling Latent Cognitive Capabilities of LLM</a></h2>
+                        <p class="authors">Danxin Cui, Sihang Jiang, <strong>Keyi Wang</strong>, Zhiyi Duan, Yanghua Xiao, Yude Bi, Jiaqing Liang, Minggui He, Shimin Tao, Yilun Liu</p>
+                        <p class="pub-summary">Quantifies the latent cognitive capabilities that surface-level benchmarks miss.</p>
                         <div class="venue-row">
-                            <span class="venue-badge venue-aaai"><i class="fas fa-calendar-day" aria-hidden="true"></i> AAAI 2026</span>
-                            <span class="poster-badge"><i class="fas fa-image" aria-hidden="true"></i> Poster</span>
+                            <span class="venue-badge venue-aaai"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> AAAI 2026</span>
+                            <span class="poster-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> Poster</span>
                             <span class="ccf-badge">CCF-A</span>
                         </div>
                         <p class="publication-meta">Singapore · January 24, 2026</p>
                         <div class="publication-links">
-                            <a class="pub-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/40302" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square" aria-hidden="true"></i> Paper</a>
-
-                            <a class="pub-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/40302/44263" target="_blank" rel="noopener noreferrer">PDF</a>
-                            <a class="pub-link" href="https://github.com/CogProbe/CogEval" target="_blank" rel="noopener noreferrer">Dataset</a>
-                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-measuring-the-unmeasurable">BibTeX</button>
+                            <a class="pub-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/40302" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> Paper</a>
+                            <a class="pub-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/40302/44263" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> PDF</a>
+                            <a class="pub-link" href="https://github.com/CogProbe/CogEval" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg> Dataset</a>
+                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-measuring-the-unmeasurable"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg> BibTeX</button>
                         </div>
                     </div>
-                                    <div class="citation-panel" id="citation-measuring-the-unmeasurable" hidden>
-                        <div class="citation-toolbar"><span>BibTeX citation</span><button class="citation-copy" type="button"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
-                        <pre tabindex="0"><code>@article{wang-coauthors-2026-measuring-the-unmeasurable,
+                    <div class="citation-panel" id="citation-measuring-the-unmeasurable" hidden>
+                        <div class="citation-toolbar">
+                            <span>BibTeX citation</span>
+                            <div class="citation-actions">
+                                <a class="citation-download" href="assets/citations/measuring-the-unmeasurable.bib" download>Download .bib</a>
+                                <button class="citation-copy" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button>
+                            </div>
+                        </div>
+                        <pre tabindex="0"><code><!-- bibtex:measuring-the-unmeasurable -->@article{cui-etal-2026-measuring,
   title = {Measuring the Unmeasurable: Unveiling Latent Cognitive Capabilities of LLM},
-  author = {Danxin, Cui and Jiang, Sihang and Wang, Keyi and Duan, Zhiyi and Xiao, Yanghua and Yude, Bi and Liang, Jiaqing and He, Minggui and Tao, Shimin and Liu, Yilun},
+  author = {Cui, Danxin and Jiang, Sihang and Wang, Keyi and Duan, Zhiyi and Xiao, Yanghua and Bi, Yude and Liang, Jiaqing and He, Minggui and Tao, Shimin and Liu, Yilun},
   year = {2026},
   journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
   volume = {40},
@@ -264,38 +318,43 @@
   doi = {10.1609/aaai.v40i36.40302},
   url = {https://ojs.aaai.org/index.php/AAAI/article/view/40302}
 }
-</code></pre>
+<!-- /bibtex:measuring-the-unmeasurable --></code></pre>
                         <p class="citation-feedback" role="status" aria-live="polite"></p>
                     </div>
                 </article>
-
             </div>
 
-            <h3 class="pub-group-heading" id="preprints-heading">Technical Reports</h3>
+            <h2 class="pub-group-heading" id="preprints-heading">Preprints &amp; Technical Reports</h2>
             <div class="publications-container" aria-labelledby="preprints-heading">
-                <article class="publication-card">
+                <article class="publication-card" id="pub-genericagent">
                     <div class="publication-image">
-                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-genericagent.svg" alt="A verbose context compressed into a dense, token-efficient core by a self-evolving agent" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <i class="fas fa-expand" aria-hidden="true"></i></span></button>
+                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-genericagent.svg?v=20261211b" alt="Overview of GenericAgent (arXiv:2604.17091): context dilution bottleneck, four components of information density maximization, and token efficiency" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
                     </div>
                     <div class="publication-content">
                         <span class="publication-type">Technical Report</span>
-                        <h3 class="publication-title">GenericAgent: A Token-Efficient Self-Evolving LLM Agent via Contextual Information Density Maximization</h3>
+                        <h3 class="publication-title"><a href="https://arxiv.org/abs/2604.17091" target="_blank" rel="noopener noreferrer">GenericAgent: A Token-Efficient Self-Evolving LLM Agent via Contextual Information Density Maximization</a></h3>
                         <p class="authors">Jiaqing Liang, Jinyi Han, Weijia Li, Xinyi Wang, Zhoujia Zhang, Zishang Jiang, Ying Liao, Tingyun Li, Ying Huang, Hao Shen, Hanyu Wu, Fang Guo, <strong>Keyi Wang</strong>, Zhonghua Hong, Zhiyu Lu, Lipeng Ma, Sihang Jiang, Yanghua Xiao</p>
+                        <p class="pub-summary">Compresses agent context into a dense, token-efficient representation to support self-evolving procedural execution.</p>
                         <div class="venue-row">
-                            <span class="venue-badge"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv:2604.17091</span>
+                            <span class="venue-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> arXiv:2604.17091</span>
                         </div>
                         <p class="publication-meta">April 2026</p>
                         <div class="publication-links">
-                            <a class="pub-link" href="https://arxiv.org/abs/2604.17091" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square" aria-hidden="true"></i> arXiv</a>
-                            <a class="pub-link" href="https://arxiv.org/pdf/2604.17091" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
-
-                            <a class="pub-link" href="https://github.com/lsdefine/GenericAgent" target="_blank" rel="noopener noreferrer">Code</a>
-                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-genericagent">BibTeX</button>
+                            <a class="pub-link" href="https://arxiv.org/abs/2604.17091" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> arXiv</a>
+                            <a class="pub-link" href="https://arxiv.org/pdf/2604.17091" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> PDF</a>
+                            <a class="pub-link" href="https://github.com/lsdefine/GenericAgent" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Code</a>
+                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-genericagent"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg> BibTeX</button>
                         </div>
                     </div>
-                                    <div class="citation-panel" id="citation-genericagent" hidden>
-                        <div class="citation-toolbar"><span>BibTeX citation</span><button class="citation-copy" type="button"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
-                        <pre tabindex="0"><code>@misc{wang-coauthors-2026-genericagent,
+                    <div class="citation-panel" id="citation-genericagent" hidden>
+                        <div class="citation-toolbar">
+                            <span>BibTeX citation</span>
+                            <div class="citation-actions">
+                                <a class="citation-download" href="assets/citations/genericagent.bib" download>Download .bib</a>
+                                <button class="citation-copy" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button>
+                            </div>
+                        </div>
+                        <pre tabindex="0"><code><!-- bibtex:genericagent -->@misc{liang-etal-2026-genericagent,
   title = {GenericAgent: A Token-Efficient Self-Evolving LLM Agent via Contextual Information Density Maximization (V1.0)},
   author = {Liang, Jiaqing and Han, Jinyi and Li, Weijia and Wang, Xinyi and Zhang, Zhoujia and Jiang, Zishang and Liao, Ying and Li, Tingyun and Huang, Ying and Shen, Hao and Wu, Hanyu and Guo, Fang and Wang, Keyi and Hong, Zhonghua and Lu, Zhiyu and Ma, Lipeng and Jiang, Sihang and Xiao, Yanghua},
   year = {2026},
@@ -304,33 +363,40 @@
   primaryClass = {cs.CL},
   url = {https://arxiv.org/abs/2604.17091}
 }
-</code></pre>
+<!-- /bibtex:genericagent --></code></pre>
                         <p class="citation-feedback" role="status" aria-live="polite"></p>
                     </div>
                 </article>
-                <article class="publication-card">
+
+                <article class="publication-card" id="pub-sea-eval">
                     <div class="publication-image">
-                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-sea-eval.svg" alt="A rising capability trajectory of a self-evolving agent, evaluated continuously across tasks beyond single episodes" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <i class="fas fa-expand" aria-hidden="true"></i></span></button>
+                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-sea-eval.svg?v=20261211b" alt="Overview of SEA-Eval (arXiv:2604.08988): Evolutionary Flywheel, sequential task stream separating genuine from pseudo-evolution, and 31.2x token disparity" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
                     </div>
                     <div class="publication-content">
-                        <span class="publication-type">Technical Report</span>
-                        <h3 class="publication-title">SEA-Eval: A Benchmark for Evaluating Self-Evolving Agents Beyond Episodic Assessment</h3>
+                        <span class="publication-type">Preprint</span>
+                        <h3 class="publication-title"><a href="https://arxiv.org/abs/2604.08988" target="_blank" rel="noopener noreferrer">SEA-Eval: A Benchmark for Evaluating Self-Evolving Agents Beyond Episodic Assessment</a></h3>
                         <p class="authors">Sihang Jiang, Lipeng Ma, Zhonghua Hong, <strong>Keyi Wang</strong>, Zhiyu Lu, Tengfei Wang, Shisong Chen, Jinghao Zhang, Tianjun Pan, Weijia Li, Jiaqing Liang, Yanghua Xiao</p>
+                        <p class="pub-summary">Measures continuous capability growth of self-evolving agents across tasks beyond isolated single-episode tests.</p>
                         <div class="venue-row">
-                            <span class="venue-badge"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv:2604.08988</span>
+                            <span class="venue-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> arXiv:2604.08988</span>
                         </div>
                         <p class="publication-meta">April 2026</p>
                         <div class="publication-links">
-                            <a class="pub-link" href="https://arxiv.org/abs/2604.08988" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square" aria-hidden="true"></i> arXiv</a>
-                            <a class="pub-link" href="https://arxiv.org/pdf/2604.08988" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
-
-                            <a class="pub-link" href="https://leaperovo.github.io/SEA-Eval/" target="_blank" rel="noopener noreferrer">Project</a>
-                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-sea-eval">BibTeX</button>
+                            <a class="pub-link" href="https://arxiv.org/abs/2604.08988" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> arXiv</a>
+                            <a class="pub-link" href="https://arxiv.org/pdf/2604.08988" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> PDF</a>
+                            <a class="pub-link" href="https://leaperovo.github.io/SEA-Eval/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Project</a>
+                            <button class="pub-link citation-toggle" type="button" aria-expanded="false" aria-controls="citation-sea-eval"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg> BibTeX</button>
                         </div>
                     </div>
-                                    <div class="citation-panel" id="citation-sea-eval" hidden>
-                        <div class="citation-toolbar"><span>BibTeX citation</span><button class="citation-copy" type="button"><i class="far fa-copy" aria-hidden="true"></i> Copy</button></div>
-                        <pre tabindex="0"><code>@misc{wang-coauthors-2026-sea-eval,
+                    <div class="citation-panel" id="citation-sea-eval" hidden>
+                        <div class="citation-toolbar">
+                            <span>BibTeX citation</span>
+                            <div class="citation-actions">
+                                <a class="citation-download" href="assets/citations/sea-eval.bib" download>Download .bib</a>
+                                <button class="citation-copy" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button>
+                            </div>
+                        </div>
+                        <pre tabindex="0"><code><!-- bibtex:sea-eval -->@misc{jiang-etal-2026-sea-eval,
   title = {SEA-Eval: A Benchmark for Evaluating Self-Evolving Agents Beyond Episodic Assessment},
   author = {Jiang, Sihang and Ma, Lipeng and Hong, Zhonghua and Wang, Keyi and Lu, Zhiyu and Wang, Tengfei and Chen, Shisong and Zhang, Jinghao and Pan, Tianjun and Li, Weijia and Liang, Jiaqing and Xiao, Yanghua},
   year = {2026},
@@ -339,28 +405,29 @@
   primaryClass = {cs.AI},
   url = {https://arxiv.org/abs/2604.08988}
 }
-</code></pre>
+<!-- /bibtex:sea-eval --></code></pre>
                         <p class="citation-feedback" role="status" aria-live="polite"></p>
                     </div>
                 </article>
             </div>
-            <h3 class="pub-group-heading" id="patents-heading">Patents</h3>
+
+            <h2 class="pub-group-heading" id="patents-heading">Patents</h2>
             <div class="publications-container" aria-labelledby="patents-heading">
-                <article class="publication-card">
+                <article class="publication-card" id="pub-patent">
                     <div class="publication-image">
-                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-patent.svg" alt="A degraded human posture restored to a clean pose by a diffusion model" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <i class="fas fa-expand" aria-hidden="true"></i></span></button>
+                        <button class="figure-trigger" type="button" aria-label="View enlarged figure"><img src="assets/pub-patent.svg?v=20261211b" alt="Overview of Patent CN202311293866.1: adaptive network enhanced diffusion model restoring degraded human posture scenes" class="publication-photo" loading="lazy"><span class="figure-hint">View figure <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
                     </div>
                     <div class="publication-content">
                         <span class="publication-type">Patent</span>
-                        <h3 class="publication-title"><a
-                            href="https://kns.cnki.net/kcms2/article/abstract?v=db-EbSzo3ogQQ2suhcDkqH9SG6WMZMtoP-UEqjPJ5R-ZD2f3vMr_SVaDm9J2U9Kf5ZHrSSXUojANLN1z7NpOtcXUIsbTfL9A82s50WDhG2wQvBrOO-IHhKgOPnHdBNS3G10nU4CN_E9hBiFN-CQX1PuzJPp3rtuSyxU6WfOyzh5rwHFVAKfQPA==&uniplatform=NZKPT&language=CHS" target="_blank" rel="noopener noreferrer">
-                            A Human Posture Scene Restoration Method Based on the Adaptive Network Enhanced Diffusion Model (一種基於適配網絡增强擴散模型的人體姿態場景恢復方法)
-                        </a></h3>
+                        <h3 class="publication-title"><a href="https://kns.cnki.net/kcms2/article/abstract?v=db-EbSzo3ogQQ2suhcDkqH9SG6WMZMtoP-UEqjPJ5R-ZD2f3vMr_SVaDm9J2U9Kf5ZHrSSXUojANLN1z7NpOtcXUIsbTfL9A82s50WDhG2wQvBrOO-IHhKgOPnHdBNS3G10nU4CN_E9hBiFN-CQX1PuzJPp3rtuSyxU6WfOyzh5rwHFVAKfQPA==&uniplatform=NZKPT&language=CHS" target="_blank" rel="noopener noreferrer">A Human Posture Scene Restoration Method Based on the Adaptive Network Enhanced Diffusion Model (一種基於適配網絡增强擴散模型的人體姿態場景恢復方法)</a></h3>
                         <p class="authors">Ding Chen, <strong>Keyi Wang</strong>, Zhou Yu, Jun Yu</p>
-                        <span class="venue-badge"><i class="fas fa-file-contract" aria-hidden="true"></i> Patent · CN202311293866.1</span>
+                        <p class="pub-summary">Restores degraded human posture scenes using an adaptive-network-enhanced diffusion model.</p>
+                        <div class="venue-row">
+                            <span class="venue-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg> Patent · CN202311293866.1</span>
+                        </div>
                         <p class="publication-meta">Granted · January 12, 2024</p>
                         <div class="publication-links">
-                            <a class="pub-link" href="https://kns.cnki.net/kcms2/article/abstract?v=db-EbSzo3ogQQ2suhcDkqH9SG6WMZMtoP-UEqjPJ5R-ZD2f3vMr_SVaDm9J2U9Kf5ZHrSSXUojANLN1z7NpOtcXUIsbTfL9A82s50WDhG2wQvBrOO-IHhKgOPnHdBNS3G10nU4CN_E9hBiFN-CQX1PuzJPp3rtuSyxU6WfOyzh5rwHFVAKfQPA==&uniplatform=NZKPT&language=CHS" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square" aria-hidden="true"></i> CNKI</a>
+                            <a class="pub-link" href="https://kns.cnki.net/kcms2/article/abstract?v=db-EbSzo3ogQQ2suhcDkqH9SG6WMZMtoP-UEqjPJ5R-ZD2f3vMr_SVaDm9J2U9Kf5ZHrSSXUojANLN1z7NpOtcXUIsbTfL9A82s50WDhG2wQvBrOO-IHhKgOPnHdBNS3G10nU4CN_E9hBiFN-CQX1PuzJPp3rtuSyxU6WfOyzh5rwHFVAKfQPA==&uniplatform=NZKPT&language=CHS" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> CNKI</a>
                         </div>
                     </div>
                 </article>
@@ -372,8 +439,13 @@
         <div class="figure-dialog-heading"><p id="figure-dialog-title"></p><button class="figure-close" type="button" aria-label="Close enlarged figure">×</button></div>
         <img id="figure-dialog-image" alt="">
     </dialog>
-    <div id="footer-container"></div>
-    <script src="components/load-components.js?v=b60bbebc26"></script>
+    <!-- component:footer -->
+    <footer>
+        <p>© <span id="footerYear">2026</span> Keyi Wang (王可逸) · <a href="mailto:wky32768@qq.com">Email</a></p>
+        <p class="last-modified">Content updated: <span id="lastModifiedDate"></span></p>
+    </footer>
+    <!-- /component:footer -->
+    <script src="components/load-components.js?v=20261211" defer></script>
     <script src="assets/stats.js" defer></script>
 </body>
 

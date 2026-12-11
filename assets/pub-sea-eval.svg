@@ -1,57 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="A rising capability trajectory of a self-evolving agent, evaluated continuously across tasks beyond single episodes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Overview of SEA-Eval (arXiv:2604.08988): Evolutionary Flywheel architecture, sequential task stream distinguishing genuine evolution from pseudo-evolution, and SR plus token convergence T metrics revealing up to 31.2x token disparity">
   <defs>
-    <linearGradient id="bgS" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgSE" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FDF8F3"/>
-      <stop offset="1" stop-color="#F1E7DA"/>
+      <stop offset="1" stop-color="#F2E7DA"/>
     </linearGradient>
-    <linearGradient id="burgS" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#A63446"/>
-      <stop offset="1" stop-color="#8B2635"/>
-    </linearGradient>
+    <filter id="shSE" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#6B5844" flood-opacity="0.11"/>
+    </filter>
+    <marker id="arrSE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B2635"/>
+    </marker>
+    <marker id="arrSEs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#5B6D5E"/>
+    </marker>
   </defs>
 
-  <rect width="1200" height="420" rx="20" fill="url(#bgS)"/>
-  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="2"/>
+  <rect width="1200" height="420" rx="20" fill="url(#bgSE)"/>
+  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="1.8"/>
+  <circle cx="1152" cy="46" r="90" fill="#8B2635" opacity="0.035"/>
+  <circle cx="48" cy="382" r="98" fill="#6B7B6E" opacity="0.04"/>
 
-  <!-- capability axis -->
-  <text x="96" y="92" font-family="'Source Sans 3', sans-serif" font-size="15" font-weight="600" fill="#5A5A5A">capability</text>
-  <g stroke="#8B2635" stroke-width="4" stroke-linecap="round" fill="#8B2635">
-    <line x1="120" y1="330" x2="120" y2="104"/>
-    <polygon points="120,96 112,112 128,112" stroke="none"/>
-    <line x1="120" y1="330" x2="960" y2="330"/>
-  </g>
-
-  <!-- episode boundaries (dashed) that continuous evaluation crosses -->
-  <g stroke="#CFC9BD" stroke-width="2" stroke-dasharray="5 7">
-    <line x1="300" y1="120" x2="300" y2="326"/>
-    <line x1="470" y1="120" x2="470" y2="326"/>
-    <line x1="640" y1="120" x2="640" y2="326"/>
-    <line x1="810" y1="120" x2="810" y2="326"/>
-  </g>
-  <text x="640" y="360" font-family="'Source Sans 3', sans-serif" font-size="14" fill="#9AA79C" text-anchor="middle">episode boundaries</text>
-
-  <!-- evolution trajectory -->
-  <polyline points="210,300 385,262 555,224 725,186 875,150" fill="none" stroke="url(#burgS)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- evaluation check discs under each step -->
+  <!-- PANEL 1: Evolutionary Flywheel -->
   <g>
-    <g transform="translate(210,334)"><circle r="9" fill="#6B7B6E"/><polyline points="-4,0 -1,4 5,-4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <g transform="translate(385,334)"><circle r="9" fill="#6B7B6E"/><polyline points="-4,0 -1,4 5,-4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <g transform="translate(555,334)"><circle r="9" fill="#6B7B6E"/><polyline points="-4,0 -1,4 5,-4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <g transform="translate(725,334)"><circle r="9" fill="#6B7B6E"/><polyline points="-4,0 -1,4 5,-4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <rect x="34" y="30" width="346" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shSE)"/>
+    <text x="56" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">01 · THEORY</text>
+    <text x="56" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Evolutionary Flywheel</text>
+
+    <!-- Flywheel diagram centered at (207, 212) -->
+    <circle cx="207" cy="212" r="78" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1.5"/>
+    <!-- 4 directional arcs -->
+    <path d="M225 137 A78 78 0 0 1 282 192" fill="none" stroke="#8B2635" stroke-width="2.4" marker-end="url(#arrSE)"/>
+    <path d="M282 230 A78 78 0 0 1 227 287" fill="none" stroke="#5B6D5E" stroke-width="2.4" marker-end="url(#arrSEs)"/>
+    <path d="M189 287 A78 78 0 0 1 132 232" fill="none" stroke="#8B2635" stroke-width="2.4" marker-end="url(#arrSE)"/>
+    <path d="M132 194 A78 78 0 0 1 187 137" fill="none" stroke="#5B6D5E" stroke-width="2.4" marker-end="url(#arrSEs)"/>
+
+    <!-- Center core -->
+    <circle cx="207" cy="212" r="34" fill="#FFFFFF" stroke="#8B2635" stroke-width="2"/>
+    <text x="207" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#8B2635" text-anchor="middle">SEA</text>
+    <text x="207" y="226" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#6E6259" text-anchor="middle">Core</text>
+
+    <!-- 4 Flywheel stage badges -->
+    <rect x="163" y="114" width="88" height="24" rx="12" fill="#F8ECEE" stroke="#E3C3C9" stroke-width="1"/>
+    <text x="207" y="130" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" text-anchor="middle">Execute</text>
+
+    <rect x="266" y="200" width="88" height="24" rx="12" fill="#EEF2EE" stroke="#CBD6CD" stroke-width="1"/>
+    <text x="310" y="216" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#536556" text-anchor="middle">Accumulate</text>
+
+    <rect x="161" y="286" width="92" height="24" rx="12" fill="#FBF5E2" stroke="#E5D399" stroke-width="1"/>
+    <text x="207" y="302" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8E6E14" text-anchor="middle">Consolidate</text>
+
+    <rect x="58" y="200" width="88" height="24" rx="12" fill="#EEF2EE" stroke="#CBD6CD" stroke-width="1"/>
+    <text x="102" y="216" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#536556" text-anchor="middle">Transfer</text>
+
+    <text x="207" y="346" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#2C2C2C" text-anchor="middle">Beyond episodic amnesia</text>
+    <text x="207" y="366" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">Continuous cross-task digital embodiment</text>
   </g>
 
-  <!-- trajectory nodes -->
-  <g fill="#fff">
-    <circle cx="210" cy="300" r="15" stroke="#6B7B6E" stroke-width="4"/>
-    <circle cx="385" cy="262" r="15" stroke="#C9A227" stroke-width="4"/>
-    <circle cx="555" cy="224" r="15" stroke="#6B7B6E" stroke-width="4"/>
-    <circle cx="725" cy="186" r="15" stroke="#C9A227" stroke-width="4"/>
-  </g>
-  <!-- final evaluated state -->
-  <circle cx="875" cy="150" r="21" fill="url(#burgS)"/>
-  <polyline points="864,150 872,158 888,141" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="386" y1="210" x2="408" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrSE)"/>
 
-  <!-- caption -->
-  <text x="540" y="392" font-family="'Source Sans 3', sans-serif" font-size="18" font-style="italic" font-weight="600" fill="#5A6B5E" text-anchor="middle">continuous evaluation, beyond episodic assessment</text>
+  <!-- PANEL 2: Sequential Task Stream Trajectory -->
+  <g>
+    <rect x="416" y="30" width="404" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shSE)"/>
+    <text x="438" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">02 · SEQUENTIAL STREAM</text>
+    <text x="438" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Genuine vs. Pseudo-Evolution</text>
+
+    <!-- Chart canvas -->
+    <rect x="438" y="100" width="360" height="194" rx="12" fill="#FDF8F3" stroke="#E9DFD3" stroke-width="1.2"/>
+    <g stroke="#EAE0D4" stroke-width="1" stroke-dasharray="3 3">
+      <line x1="474" y1="140" x2="778" y2="140"/>
+      <line x1="474" y1="184" x2="778" y2="184"/>
+      <line x1="474" y1="228" x2="778" y2="228"/>
+    </g>
+    <line x1="474" y1="264" x2="780" y2="264" stroke="#8B7A66" stroke-width="1.5"/>
+    <line x1="474" y1="264" x2="474" y2="116" stroke="#8B7A66" stroke-width="1.5"/>
+
+    <!-- Pseudo-evolution curve (high/erratic token cost T) -->
+    <polyline points="494,162 560,144 626,158 692,136 758,150" fill="none" stroke="#8B2635" stroke-width="2.4" stroke-dasharray="6 4"/>
+    <g fill="#8B2635">
+      <circle cx="494" cy="162" r="4"/>
+      <circle cx="560" cy="144" r="4"/>
+      <circle cx="626" cy="158" r="4"/>
+      <circle cx="692" cy="136" r="4"/>
+      <circle cx="758" cy="150" r="4"/>
+    </g>
+
+    <!-- Genuine evolution curve (token cost T converges downward) -->
+    <polyline points="494,168 560,196 626,224 692,240 758,246" fill="none" stroke="#5B6D5E" stroke-width="2.8" stroke-linecap="round"/>
+    <g fill="#5B6D5E" stroke="#FFFFFF" stroke-width="1.5">
+      <circle cx="494" cy="168" r="5"/>
+      <circle cx="560" cy="196" r="5"/>
+      <circle cx="626" cy="224" r="5"/>
+      <circle cx="692" cy="240" r="5"/>
+      <circle cx="758" cy="246" r="5"/>
+    </g>
+
+    <!-- Labels inside chart -->
+    <text x="772" y="122" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" text-anchor="end">Pseudo-evolution (T stays high)</text>
+    <rect x="606" y="187" width="170" height="20" rx="10" fill="#FDF8F3" fill-opacity="0.92"/>
+    <text x="772" y="201" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556" text-anchor="end">Genuine evolution (T ↓)</text>
+
+    <!-- X axis labels -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">
+      <text x="494" y="282">Task 1</text>
+      <text x="560" y="282">Task 2</text>
+      <text x="626" y="282">Task 3</text>
+      <text x="692" y="282">Task 4</text>
+      <text x="758" y="282">Task N</text>
+    </g>
+    <text x="458" y="190" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#6E6259" text-anchor="middle" transform="rotate(-90 458 190)">Token Cost (T)</text>
+
+    <!-- 3 evaluation dimensions -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">
+      <rect x="438" y="312" width="114" height="28" rx="14" fill="#EEF2EE" stroke="#CBD6CD" stroke-width="1"/>
+      <text x="495" y="330" fill="#536556">Evolutionary Gain</text>
+      <rect x="560" y="312" width="110" height="28" rx="14" fill="#FBF5E2" stroke="#E5D399" stroke-width="1"/>
+      <text x="615" y="330" fill="#8E6E14">Stability</text>
+      <rect x="678" y="312" width="120" height="28" rx="14" fill="#F8ECEE" stroke="#E3C3C9" stroke-width="1"/>
+      <text x="738" y="330" fill="#8B2635">Alignment Conv.</text>
+    </g>
+    <text x="618" y="368" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259" text-anchor="middle">Evaluated continuously over sequential task streams</text>
+  </g>
+
+  <line x1="826" y1="210" x2="848" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrSE)"/>
+
+  <!-- PANEL 3: Primary Metrics & 31.2x Disparity -->
+  <g>
+    <rect x="856" y="30" width="310" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shSE)"/>
+    <text x="878" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">03 · KEY FINDING</text>
+    <text x="878" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Beyond Success Rate</text>
+
+    <!-- Big 31.2x callout -->
+    <rect x="878" y="102" width="266" height="114" rx="12" fill="#FDF3F5" stroke="#E5BFC6" stroke-width="1.3"/>
+    <text x="1011" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#8B2635" text-anchor="middle">31.2×</text>
+    <text x="1011" y="178" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2C2C2C" text-anchor="middle">Token cost gap at similar SR</text>
+    <text x="1011" y="198" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">SR alone creates a capability illusion</text>
+
+    <!-- Two metric definition tiles -->
+    <rect x="878" y="232" width="126" height="134" rx="12" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1.2"/>
+    <text x="941" y="272" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#8B2635" text-anchor="middle">SR</text>
+    <text x="941" y="298" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#2C2C2C" text-anchor="middle">Success Rate</text>
+    <text x="941" y="318" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">Necessary, but</text>
+    <text x="941" y="334" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">not sufficient</text>
+
+    <rect x="1018" y="232" width="126" height="134" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.2"/>
+    <text x="1081" y="272" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#536556" text-anchor="middle">T</text>
+    <text x="1081" y="298" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#2C2C2C" text-anchor="middle">Token Cost</text>
+    <text x="1081" y="318" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#536556" text-anchor="middle">Convergence</text>
+    <text x="1081" y="334" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#536556" text-anchor="middle">proves evolution</text>
+  </g>
 </svg>

@@ -1,6 +1,7 @@
 <nav role="navigation" aria-label="Main navigation">
     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">
-        <i class="fas fa-moon" aria-hidden="true"></i>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
     </button>
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navSection" aria-expanded="false">
         <span></span>
@@ -8,14 +9,19 @@
         <span></span>
     </button>
     <div class="nav-section" id="navSection" aria-label="Navigation menu">
-        <a href="index.html"><i class="fas fa-user" aria-hidden="true"></i> About</a>
-        <a href="publications.html"><i class="fas fa-book" aria-hidden="true"></i> Publications</a>
-        <a href="internship.html"><i class="fas fa-briefcase" aria-hidden="true"></i> Experience</a>
-        <a href="assets/resume_cn_261008_v3.pdf" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i> CV 中文</a>
-        <a href="assets/EnglishCV.pdf" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt" aria-hidden="true"></i> CV English</a>
-        <a href="education.html"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</a>
-        <a href="awards.html"><i class="fas fa-trophy" aria-hidden="true"></i> Awards</a>
-        <a href="friends.html"><i class="fas fa-user-friends" aria-hidden="true"></i> Friends</a>
-        <a href="interests.html"><i class="fas fa-heart" aria-hidden="true"></i> Interests</a>
+        <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> About</a>
+        <a href="publications.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Publications</a>
+        <a href="internship.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Experience</a>
+        <details class="nav-dropdown">
+            <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> CV <svg class="icon icon-caret" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+            <div class="nav-dropdown-menu">
+                <a href="assets/CV_Chinese.pdf" target="_blank" rel="noopener noreferrer">CV 中文 (PDF)</a>
+                <a href="assets/CV_English.pdf" target="_blank" rel="noopener noreferrer">CV English (PDF)</a>
+            </div>
+        </details>
+        <a href="education.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Education</a>
+        <a href="awards.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg> Awards</a>
+        <a href="friends.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Friends</a>
+        <a href="interests.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Interests</a>
     </div>
 </nav>

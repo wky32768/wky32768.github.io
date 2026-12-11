@@ -1,64 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="A verbose context compressed into a dense, token-efficient core by a self-evolving agent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Overview of GenericAgent (arXiv:2604.17091): long-horizon context bloat, four components for context information density maximization (atomic tools, hierarchical memory, self-evolution into SOPs/code, context compression), and token-efficient performance">
   <defs>
-    <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgGA" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FDF8F3"/>
-      <stop offset="1" stop-color="#F1E7DA"/>
+      <stop offset="1" stop-color="#F2E7DA"/>
     </linearGradient>
-    <linearGradient id="burgG" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#A63446"/>
-      <stop offset="1" stop-color="#8B2635"/>
+    <linearGradient id="sageGA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B6D5E"/>
+      <stop offset="1" stop-color="#7D9280"/>
     </linearGradient>
+    <filter id="shGA" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#6B5844" flood-opacity="0.11"/>
+    </filter>
+    <marker id="arrGA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B2635"/>
+    </marker>
   </defs>
 
-  <rect width="1200" height="420" rx="20" fill="url(#bgG)"/>
-  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="2"/>
+  <rect width="1200" height="420" rx="20" fill="url(#bgGA)"/>
+  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="1.8"/>
+  <circle cx="46" cy="46" r="88" fill="#8B2635" opacity="0.03"/>
+  <circle cx="1152" cy="382" r="98" fill="#6B7B6E" opacity="0.04"/>
 
-  <!-- ===== LEFT: verbose context (many tokens, sparse signal) ===== -->
-  <rect x="95" y="95" width="330" height="225" rx="14" fill="#fff" stroke="#E4D7C7" stroke-width="2"/>
-  <g stroke-linecap="round">
-    <line x1="120" y1="128" x2="380" y2="128" stroke="#CFC9BD" stroke-width="8"/>
-    <line x1="120" y1="152" x2="300" y2="152" stroke="#C9A227" stroke-width="8"/>
-    <line x1="120" y1="176" x2="350" y2="176" stroke="#CFC9BD" stroke-width="8"/>
-    <line x1="120" y1="200" x2="240" y2="200" stroke="#CFC9BD" stroke-width="8"/>
-    <line x1="120" y1="224" x2="320" y2="224" stroke="#CFC9BD" stroke-width="8"/>
-    <line x1="120" y1="248" x2="270" y2="248" stroke="#6B7B6E" stroke-width="8"/>
-    <line x1="120" y1="272" x2="360" y2="272" stroke="#CFC9BD" stroke-width="8"/>
-    <line x1="120" y1="296" x2="210" y2="296" stroke="#CFC9BD" stroke-width="8"/>
-  </g>
-  <text x="260" y="348" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="600" fill="#5A6B5E" text-anchor="middle">verbose · redundant</text>
-
-  <!-- ===== MIDDLE: maximize density ===== -->
-  <text x="600" y="180" font-family="'Source Sans 3', sans-serif" font-size="17" font-weight="600" fill="#9A8420" text-anchor="middle">maximize density</text>
-  <g stroke="#8B2635" stroke-width="5" stroke-linecap="round" fill="none">
-    <line x1="548" y1="210" x2="648" y2="210"/>
-    <polyline points="630,194 650,210 630,226"/>
-  </g>
-
-  <!-- ===== RIGHT: dense, token-efficient core ===== -->
-  <!-- self-evolve loop -->
-  <text x="865" y="98" font-family="'Source Sans 3', sans-serif" font-size="14" font-weight="600" fill="#6B7B6E" text-anchor="middle">self-evolve</text>
-  <g fill="none" stroke="#C9A227" stroke-width="4" stroke-linecap="round">
-    <path d="M881 122 A16 16 0 1 1 865 106"/>
-    <polyline points="857,101 865,106 861,115"/>
-  </g>
-
-  <rect x="780" y="150" width="170" height="120" rx="12" fill="url(#burgG)"/>
+  <!-- PANEL 1: Long-Horizon Context Bloat -->
   <g>
-    <rect x="800" y="168" width="20" height="20" rx="4" fill="#FDF3D6"/>
-    <rect x="830" y="168" width="20" height="20" rx="4" fill="#E8C547"/>
-    <rect x="860" y="168" width="20" height="20" rx="4" fill="#FDF3D6"/>
-    <rect x="890" y="168" width="20" height="20" rx="4" fill="#E8C547"/>
-    <rect x="920" y="168" width="20" height="20" rx="4" fill="#FDF3D6"/>
-    <rect x="800" y="200" width="20" height="20" rx="4" fill="#E8C547"/>
-    <rect x="830" y="200" width="20" height="20" rx="4" fill="#FDF3D6"/>
-    <rect x="860" y="200" width="20" height="20" rx="4" fill="#E8C547"/>
-    <rect x="890" y="200" width="20" height="20" rx="4" fill="#FDF3D6"/>
-    <rect x="920" y="200" width="20" height="20" rx="4" fill="#E8C547"/>
-    <rect x="800" y="232" width="20" height="20" rx="4" fill="#FDF3D6"/>
-    <rect x="830" y="232" width="20" height="20" rx="4" fill="#E8C547"/>
-    <rect x="860" y="232" width="20" height="20" rx="4" fill="#FDF3D6"/>
-    <rect x="890" y="232" width="20" height="20" rx="4" fill="#E8C547"/>
-    <rect x="920" y="232" width="20" height="20" rx="4" fill="#FDF3D6"/>
+    <rect x="34" y="30" width="322" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shGA)"/>
+    <text x="56" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">01 · BOTTLENECK</text>
+    <text x="56" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Context Dilution</text>
+
+    <!-- Visual stack of bloated context -->
+    <rect x="56" y="102" width="278" height="214" rx="12" fill="#FDF8F3" stroke="#E9DFD3" stroke-width="1.2"/>
+    <text x="72" y="124" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#8B7A66" letter-spacing="0.8">CONVENTIONAL AGENT CONTEXT</text>
+
+    <rect x="72" y="136" width="246" height="30" rx="6" fill="#E6DAD0"/>
+    <text x="84" y="155" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259">Verbose tool schemas &amp; docs</text>
+
+    <rect x="72" y="174" width="246" height="36" rx="6" fill="#E6DAD0"/>
+    <text x="84" y="196" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259">Raw environment logs &amp; HTML</text>
+
+    <rect x="72" y="218" width="246" height="34" rx="6" fill="#EAD6D9"/>
+    <text x="84" y="239" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#8B2635">Noisy retrieved history</text>
+
+    <rect x="72" y="262" width="246" height="36" rx="6" fill="#F4F8F4" stroke="#5B6D5E" stroke-width="1.3"/>
+    <rect x="76" y="266" width="54" height="28" rx="4" fill="#5B6D5E"/>
+    <text x="103" y="284" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Signal</text>
+    <text x="142" y="284" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Crowded out by noise</text>
+
+    <text x="195" y="346" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#8B2635" text-anchor="middle">Low decision-relevant density</text>
+    <text x="195" y="366" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259" text-anchor="middle">+ Experience lost across episodes</text>
   </g>
-  <text x="865" y="300" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="600" fill="#8B2635" text-anchor="middle">dense · token-efficient</text>
+
+  <line x1="362" y1="210" x2="384" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrGA)"/>
+
+  <!-- PANEL 2: 4 Core Components of GenericAgent -->
+  <g>
+    <rect x="392" y="30" width="430" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shGA)"/>
+    <text x="414" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">02 · GENERICAGENT ARCHITECTURE</text>
+    <text x="414" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Context Information Density Maximization</text>
+
+    <!-- 2x2 Architecture Grid -->
+    <rect x="414" y="104" width="186" height="114" rx="12" fill="#FDF8F3" stroke="#D8C8B6" stroke-width="1.3"/>
+    <text x="430" y="128" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635">01 · ATOMIC TOOLS</text>
+    <text x="430" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#2C2C2C">Minimal Tool Set</text>
+    <text x="430" y="174" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Lean, composable interface</text>
+    <text x="430" y="191" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">without schema overhead</text>
+
+    <rect x="614" y="104" width="186" height="114" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.3"/>
+    <text x="630" y="128" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556">02 · MEMORY</text>
+    <text x="630" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#2C2C2C">Hierarchical View</text>
+    <text x="630" y="174" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Compact top-level index,</text>
+    <text x="630" y="191" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">drills down on demand</text>
+
+    <rect x="414" y="232" width="186" height="114" rx="12" fill="#FBF5E2" stroke="#E5D399" stroke-width="1.3"/>
+    <text x="430" y="256" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8E6E14">03 · SELF-EVOLUTION</text>
+    <text x="430" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#2C2C2C">SOPs &amp; Code Skills</text>
+    <text x="430" y="302" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Distills verified trajectories</text>
+    <text x="430" y="319" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">into reusable procedures</text>
+
+    <rect x="614" y="232" width="186" height="114" rx="12" fill="#FDF3F5" stroke="#E5BFC6" stroke-width="1.3"/>
+    <text x="630" y="256" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635">04 · COMPRESSION</text>
+    <text x="630" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#2C2C2C">Active Truncation</text>
+    <text x="630" y="302" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Sustains dense context</text>
+    <text x="630" y="319" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">across long executions</text>
+
+    <text x="607" y="372" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259" text-anchor="middle">Performance scales with density, not raw context length</text>
+  </g>
+
+  <line x1="828" y1="210" x2="850" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrGA)"/>
+
+  <!-- PANEL 3: Dense Core & Efficiency Gains -->
+  <g>
+    <rect x="858" y="30" width="308" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shGA)"/>
+    <text x="880" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">03 · OUTCOME</text>
+    <text x="880" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Dense &amp; Evolving</text>
+
+    <!-- Visual token budget comparison -->
+    <rect x="880" y="104" width="264" height="134" rx="12" fill="#FDF8F3" stroke="#E9DFD3" stroke-width="1.2"/>
+    <text x="896" y="128" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B7A66">TOKEN BUDGET COMPARISON</text>
+
+    <text x="896" y="152" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259">Standard Agent</text>
+    <rect x="896" y="160" width="232" height="16" rx="8" fill="#E3C3C9"/>
+
+    <text x="896" y="198" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#536556">GenericAgent (Dense Core)</text>
+    <rect x="896" y="206" width="84" height="16" rx="8" fill="url(#sageGA)"/>
+    <text x="990" y="218" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556">Far fewer tokens</text>
+
+    <!-- Evaluated dimensions -->
+    <rect x="880" y="254" width="264" height="114" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.2"/>
+    <text x="896" y="278" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556" letter-spacing="0.8">VERIFIED ACROSS</text>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#2C2C2C">
+      <text x="896" y="302">• Task Completion &amp; SOP-Bench</text>
+      <text x="896" y="324">• Tool Efficiency &amp; Memory</text>
+      <text x="896" y="346">• Continuous Cross-Task Growth</text>
+    </g>
+  </g>
 </svg>

@@ -1,82 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="An iceberg of latent cognitive capability, its hidden depth quantified on a measuring gauge">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Overview of Measuring the Unmeasurable (AAAI 2026): limitations of coarse single-task benchmarks, CogEval latent cognitive capability profiling across intermediate reasoning traces, and reliable generalization to high-stakes domains">
   <defs>
-    <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgAA" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FDF8F3"/>
-      <stop offset="1" stop-color="#F1E7DA"/>
+      <stop offset="1" stop-color="#F2E7DA"/>
     </linearGradient>
-    <linearGradient id="burgA" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="burgAA" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#A63446"/>
       <stop offset="1" stop-color="#8B2635"/>
     </linearGradient>
-    <linearGradient id="iceA" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#B9515F"/>
-      <stop offset="1" stop-color="#8B2635"/>
-    </linearGradient>
+    <filter id="shAA" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#6B5844" flood-opacity="0.11"/>
+    </filter>
+    <marker id="arrAA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B2635"/>
+    </marker>
   </defs>
 
-  <rect width="1200" height="420" rx="20" fill="url(#bgA)"/>
-  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="2"/>
+  <rect width="1200" height="420" rx="20" fill="url(#bgAA)"/>
+  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="1.8"/>
+  <circle cx="1150" cy="48" r="90" fill="#8B2635" opacity="0.035"/>
+  <circle cx="48" cy="382" r="98" fill="#6B7B6E" opacity="0.04"/>
 
-  <!-- ===== LEFT: Iceberg — observable tip vs. latent depth ===== -->
-  <!-- sea -->
-  <rect x="70" y="196" width="470" height="168" rx="10" fill="#6B7B6E" opacity="0.12"/>
-  <!-- waterline -->
-  <line x1="70" y1="196" x2="540" y2="196" stroke="#6B7B6E" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
-
-  <!-- submerged mass (latent capability) -->
-  <path d="M250 196 H372 L410 250 L372 320 L300 352 L232 322 L206 250 Z" fill="url(#iceA)" opacity="0.45"/>
-  <!-- tip above water (observable performance) -->
-  <path d="M311 96 L372 196 H250 Z" fill="url(#iceA)"/>
-
-  <!-- latent capability nodes hidden inside the submerged mass -->
+  <!-- PANEL 1: Coarse Single-Task Benchmarks -->
   <g>
-    <line x1="300" y1="244" x2="342" y2="278" stroke="#fff" stroke-width="2" opacity="0.5"/>
-    <line x1="300" y1="244" x2="286" y2="300" stroke="#fff" stroke-width="2" opacity="0.5"/>
-    <line x1="342" y1="278" x2="286" y2="300" stroke="#fff" stroke-width="2" opacity="0.5"/>
-    <circle cx="300" cy="244" r="12" fill="#fff" stroke="#C9A227" stroke-width="4"/>
-    <circle cx="342" cy="278" r="12" fill="#fff" stroke="#6B7B6E" stroke-width="4"/>
-    <circle cx="286" cy="300" r="12" fill="#fff" stroke="#C9A227" stroke-width="4"/>
+    <rect x="34" y="30" width="340" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shAA)"/>
+    <text x="56" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">01 · BLIND SPOT</text>
+    <text x="56" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Coarse Surface Eval</text>
+
+    <!-- Overlapping redundant benchmark circles -->
+    <rect x="56" y="100" width="296" height="162" rx="12" fill="#FDF8F3" stroke="#E9DFD3" stroke-width="1.2"/>
+    <circle cx="164" cy="176" r="46" fill="#8B2635" opacity="0.12" stroke="#8B2635" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <circle cx="212" cy="166" r="46" fill="#6B7B6E" opacity="0.14" stroke="#6B7B6E" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <circle cx="242" cy="196" r="44" fill="#C9A227" opacity="0.14" stroke="#B88F1D" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="148" y="179" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" text-anchor="middle">Task A</text>
+    <text x="216" y="156" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556" text-anchor="middle">Task B</text>
+    <text x="252" y="204" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8E6E14" text-anchor="middle">Task C</text>
+    <text x="204" y="250" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">Redundant single-task overlap</text>
+
+    <!-- Bullet points -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#5A5A5A">
+      <circle cx="68" cy="292" r="4" fill="#8B2635"/>
+      <text x="82" y="296">Scores final answers only</text>
+      <circle cx="68" cy="322" r="4" fill="#8B2635"/>
+      <text x="82" y="326">Ignores intermediate traces</text>
+      <circle cx="68" cy="352" r="4" fill="#8B2635"/>
+      <text x="82" y="356">Weak transfer to real tasks</text>
+    </g>
   </g>
 
-  <!-- labels -->
-  <text x="432" y="150" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="600" fill="#8B2635">observable</text>
-  <text x="446" y="300" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="600" fill="#5A6B5E">latent</text>
+  <line x1="380" y1="210" x2="402" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrAA)"/>
 
-  <!-- flow arrow -->
-  <g stroke="#8B2635" stroke-width="5" stroke-linecap="round" fill="none">
-    <line x1="600" y1="210" x2="690" y2="210"/>
-    <polyline points="672,194 692,210 672,226"/>
+  <!-- PANEL 2: CogEval Latent Cognitive Radar -->
+  <g>
+    <rect x="410" y="30" width="406" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shAA)"/>
+    <text x="432" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">02 · COGEVAL PROBE</text>
+    <text x="432" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Latent Cognitive Profile</text>
+
+    <!-- Hexagonal Radar Chart centered at (613, 214), radius 92 -->
+    <g transform="translate(613, 214)">
+      <!-- Concentric hex rings -->
+      <polygon points="0,-92 79.7,-46 79.7,46 0,92 -79.7,46 -79.7,-46" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1.2"/>
+      <polygon points="0,-62 53.7,-31 53.7,31 0,62 -53.7,31 -53.7,-31" fill="none" stroke="#E8DDD0" stroke-width="1"/>
+      <polygon points="0,-31 26.8,-15.5 26.8,15.5 0,31 -26.8,15.5 -26.8,-15.5" fill="none" stroke="#EDE4D9" stroke-width="1"/>
+      <!-- Spokes -->
+      <g stroke="#E4D7C7" stroke-width="1">
+        <line x1="0" y1="0" x2="0" y2="-92"/>
+        <line x1="0" y1="0" x2="79.7" y2="-46"/>
+        <line x1="0" y1="0" x2="79.7" y2="46"/>
+        <line x1="0" y1="0" x2="0" y2="92"/>
+        <line x1="0" y1="0" x2="-79.7" y2="46"/>
+        <line x1="0" y1="0" x2="-79.7" y2="-46"/>
+      </g>
+      <!-- Model A profile (Sage) -->
+      <polygon points="0,-78 60,-34 48,28 0,56 -64,37 -56,-32" fill="#5B6D5E" fill-opacity="0.18" stroke="#5B6D5E" stroke-width="2.2"/>
+      <!-- Model B profile (Burgundy) -->
+      <polygon points="0,-54 72,-41 66,38 0,76 -42,24 -70,-40" fill="#8B2635" fill-opacity="0.16" stroke="#8B2635" stroke-width="2.2"/>
+      <!-- Vertex dots -->
+      <circle cx="0" cy="-78" r="3.8" fill="#5B6D5E"/>
+      <circle cx="72" cy="-41" r="3.8" fill="#8B2635"/>
+      <circle cx="66" cy="38" r="3.8" fill="#8B2635"/>
+      <circle cx="0" cy="76" r="3.8" fill="#8B2635"/>
+      <circle cx="-64" cy="37" r="3.8" fill="#5B6D5E"/>
+      <circle cx="-70" cy="-40" r="3.8" fill="#8B2635"/>
+
+      <!-- Axis labels -->
+      <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#5A5A5A">
+        <text x="0" y="-102" text-anchor="middle">Deduction</text>
+        <text x="89" y="-44" text-anchor="start">Abstraction</text>
+        <text x="89" y="52" text-anchor="start">Planning</text>
+        <text x="0" y="110" text-anchor="middle">Verification</text>
+        <text x="-89" y="52" text-anchor="end">Memory</text>
+        <text x="-89" y="-44" text-anchor="end">Composition</text>
+      </g>
+    </g>
+
+    <!-- Legend -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259">
+      <circle cx="516" cy="366" r="5" fill="#8B2635"/>
+      <text x="527" y="370">Disentangled trace profile A</text>
+      <circle cx="688" cy="366" r="5" fill="#5B6D5E"/>
+      <text x="699" y="370">Profile B</text>
+    </g>
   </g>
 
-  <!-- ===== RIGHT: Gauge — measuring the unmeasurable ===== -->
-  <!-- gauge arc, sage -> gold -> burgundy -->
-  <path d="M790 300 A110 110 0 0 1 845 205" fill="none" stroke="#6B7B6E" stroke-width="14" stroke-linecap="round"/>
-  <path d="M845 205 A110 110 0 0 1 955 205" fill="none" stroke="#C9A227" stroke-width="14"/>
-  <path d="M955 205 A110 110 0 0 1 1010 300" fill="none" stroke="url(#burgA)" stroke-width="14" stroke-linecap="round"/>
+  <line x1="822" y1="210" x2="844" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrAA)"/>
 
-  <!-- ticks -->
-  <g stroke="#8B7A66" stroke-width="3" stroke-linecap="round">
-    <line x1="790" y1="300" x2="808" y2="300"/>
-    <line x1="822" y1="222" x2="835" y2="232"/>
-    <line x1="900" y1="190" x2="900" y2="208"/>
-    <line x1="978" y1="222" x2="965" y2="232"/>
-    <line x1="1010" y1="300" x2="992" y2="300"/>
+  <!-- PANEL 3: High-Stakes Domain Reliability -->
+  <g>
+    <rect x="852" y="30" width="314" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shAA)"/>
+    <text x="874" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">03 · REAL-WORLD IMPACT</text>
+    <text x="874" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Trustworthy Deployment</text>
+
+    <!-- Domain Cards -->
+    <rect x="874" y="104" width="270" height="58" rx="11" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.2"/>
+    <text x="892" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#536556">Education</text>
+    <text x="892" y="148" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Fine-grained step diagnosis</text>
+
+    <rect x="874" y="174" width="270" height="58" rx="11" fill="#FDF3F5" stroke="#E5BFC6" stroke-width="1.2"/>
+    <text x="892" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#8B2635">Healthcare</text>
+    <text x="892" y="218" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Safety &amp; reasoning reliability</text>
+
+    <rect x="874" y="244" width="270" height="58" rx="11" fill="#FBF5E2" stroke="#E5D399" stroke-width="1.2"/>
+    <text x="892" y="268" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#8E6E14">Law &amp; High-Stakes</text>
+    <text x="892" y="288" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#5A5A5A">Auditable multi-step traces</text>
+
+    <rect x="874" y="318" width="270" height="50" rx="10" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1.2"/>
+    <text x="1009" y="340" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#2C2C2C" text-anchor="middle">Unified Cognitive Framework</text>
+    <text x="1009" y="357" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">Unveiling capabilities behind surface scores</text>
   </g>
-
-  <!-- needle pointing into the measured zone -->
-  <line x1="900" y1="300" x2="925" y2="214" stroke="#8B2635" stroke-width="6" stroke-linecap="round"/>
-  <circle cx="900" cy="300" r="12" fill="url(#burgA)"/>
-  <circle cx="900" cy="300" r="4" fill="#fff"/>
-
-  <!-- cognition spark above the gauge -->
-  <g transform="translate(900,150)">
-    <line x1="0" y1="-16" x2="0" y2="-28" stroke="#C9A227" stroke-width="3" stroke-linecap="round"/>
-    <line x1="-14" y1="-6" x2="-24" y2="-12" stroke="#C9A227" stroke-width="3" stroke-linecap="round"/>
-    <line x1="14" y1="-6" x2="24" y2="-12" stroke="#C9A227" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="0" cy="4" r="16" fill="#fff" stroke="#8B2635" stroke-width="4"/>
-    <text x="0" y="11" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#8B2635" text-anchor="middle">&#968;</text>
-  </g>
-
-  <!-- caption -->
-  <text x="900" y="350" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="600" fill="#5A5A5A" text-anchor="middle">quantified</text>
 </svg>

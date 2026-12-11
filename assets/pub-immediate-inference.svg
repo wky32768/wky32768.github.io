@@ -1,55 +1,202 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="The traditional square of opposition diagram from term logic">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Overview of Immediate Inference (ACL 2026 Oral): IIBench Square of Opposition and elementary operations, LLM operator grounding gap between structural logic and surface pattern matching, and foundational impact mediating ~40% of syllogistic reasoning with rho = 0.98 cross-benchmark correlation">
   <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgII" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FDF8F3"/>
-      <stop offset="1" stop-color="#F1E7DA"/>
+      <stop offset="1" stop-color="#F2E7DA"/>
     </linearGradient>
+    <linearGradient id="burgII" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A63446"/>
+      <stop offset="1" stop-color="#8B2635"/>
+    </linearGradient>
+    <linearGradient id="sageII" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B8D7E"/>
+      <stop offset="1" stop-color="#5B6D5E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#6B5844" flood-opacity="0.11"/>
+    </filter>
+    <marker id="arrowBurg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B2635"/>
+    </marker>
+    <marker id="arrowSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6B7B6E"/>
+    </marker>
   </defs>
 
-  <rect width="1200" height="420" rx="20" fill="url(#bg2)"/>
-  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="2"/>
+  <!-- Canvas background & editorial frame -->
+  <rect width="1200" height="420" rx="20" fill="url(#bgII)"/>
+  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="1.8"/>
 
-  <!-- Square of opposition: corners A (top-left), E (top-right), I (bottom-left), O (bottom-right) -->
-  <g font-family="Georgia, 'Playfair Display', serif">
-    <!-- contradictories (diagonals) -->
-    <g stroke="#C9A227" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round">
-      <line x1="430" y1="120" x2="770" y2="300"/>
-      <line x1="770" y1="120" x2="430" y2="300"/>
-    </g>
-    <!-- edges -->
-    <g stroke="#8B2635" stroke-width="4">
-      <line x1="430" y1="120" x2="770" y2="120"/>  <!-- contraries -->
-      <line x1="430" y1="300" x2="770" y2="300"/>  <!-- subcontraries -->
-      <line x1="430" y1="120" x2="430" y2="300"/>  <!-- subalternation -->
-      <line x1="770" y1="120" x2="770" y2="300"/>
-    </g>
-    <!-- arrowheads on subalternation (downward) -->
-    <g fill="#8B2635">
-      <polygon points="430,300 422,278 438,278"/>
-      <polygon points="770,300 762,278 778,278"/>
-    </g>
+  <!-- Subtle corner decorative washes -->
+  <circle cx="48" cy="44" r="90" fill="#8B2635" opacity="0.03"/>
+  <circle cx="1156" cy="382" r="105" fill="#6B7B6E" opacity="0.04"/>
 
-    <!-- corner discs -->
-    <g>
-      <circle cx="430" cy="120" r="40" fill="#8B2635"/>
-      <circle cx="770" cy="120" r="40" fill="#6B7B6E"/>
-      <circle cx="430" cy="300" r="40" fill="#6B7B6E"/>
-      <circle cx="770" cy="300" r="40" fill="#8B2635"/>
-    </g>
-    <g fill="#fff" font-size="44" font-weight="700" text-anchor="middle">
-      <text x="430" y="136">A</text>
-      <text x="770" y="136">E</text>
-      <text x="430" y="316">I</text>
-      <text x="770" y="316">O</text>
+  <!-- ===================================================================
+       PANEL 1: IIBench · Square of Opposition & Elementary Operations
+       =================================================================== -->
+  <g>
+    <rect x="34" y="30" width="378" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <text x="56" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">01 · IIBENCH</text>
+    <text x="56" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Immediate Inference</text>
+
+    <!-- Square of Opposition centered at (223, 200) -->
+    <!-- Contradictory diagonals -->
+    <g stroke="#C9A227" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round">
+      <line x1="120" y1="138" x2="326" y2="262"/>
+      <line x1="326" y1="138" x2="120" y2="262"/>
     </g>
 
-    <!-- edge labels -->
-    <g fill="#5A5A5A" font-family="'Source Sans 3', sans-serif" font-size="20" text-anchor="middle">
-      <text x="600" y="104">contraries</text>
-      <text x="600" y="332">subcontraries</text>
+    <!-- Outer edges -->
+    <line x1="146" y1="138" x2="300" y2="138" stroke="#8B2635" stroke-width="2.4"/>
+    <line x1="146" y1="262" x2="300" y2="262" stroke="#6B7B6E" stroke-width="2.4"/>
+    <line x1="120" y1="164" x2="120" y2="232" stroke="#6B7B6E" stroke-width="2.4" marker-end="url(#arrowSage)"/>
+    <line x1="326" y1="164" x2="326" y2="232" stroke="#6B7B6E" stroke-width="2.4" marker-end="url(#arrowSage)"/>
+
+    <!-- Edge relation pills (white-backed for zero line collision) -->
+    <rect x="180" y="126" width="86" height="22" rx="11" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1"/>
+    <text x="223" y="141" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#8B2635" text-anchor="middle">contraries</text>
+
+    <rect x="171" y="251" width="104" height="22" rx="11" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1"/>
+    <text x="223" y="266" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#5B6D5E" text-anchor="middle">subcontraries</text>
+
+    <rect x="170" y="189" width="106" height="22" rx="11" fill="#FFFFFF" stroke="#E0C56B" stroke-width="1.2"/>
+    <text x="223" y="204" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#9A7815" text-anchor="middle">contradictories</text>
+
+    <!-- Subalternation side labels -->
+    <text x="72" y="203" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">subalt.</text>
+    <text x="374" y="203" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">subalt.</text>
+
+    <!-- A, E, I, O discs -->
+    <circle cx="120" cy="138" r="24" fill="url(#burgII)"/>
+    <circle cx="326" cy="138" r="24" fill="url(#sageII)"/>
+    <circle cx="120" cy="262" r="24" fill="url(#sageII)"/>
+    <circle cx="326" cy="262" r="24" fill="url(#burgII)"/>
+
+    <g fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" text-anchor="middle">
+      <text x="120" y="146">A</text>
+      <text x="326" y="146">E</text>
+      <text x="120" y="270">I</text>
+      <text x="326" y="270">O</text>
     </g>
-    <g fill="#9A8420" font-family="'Source Sans 3', sans-serif" font-size="19" text-anchor="middle">
-      <text x="600" y="222">contradictories</text>
+
+    <!-- Proposition captions -->
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#5A5A5A" text-anchor="middle">
+      <text x="120" y="106">All S are P</text>
+      <text x="326" y="106">No S are P</text>
+      <text x="120" y="302">Some S are P</text>
+      <text x="326" y="302">Some S are not P</text>
     </g>
+
+    <!-- Bottom elementary operation chips -->
+    <line x1="56" y1="322" x2="390" y2="322" stroke="#EFE6DC" stroke-width="1.2"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+      <rect x="56" y="336" width="98" height="28" rx="14" fill="#F8ECEE" stroke="#E3C3C9" stroke-width="1"/>
+      <text x="105" y="354" fill="#8B2635">Conversion</text>
+
+      <rect x="166" y="336" width="94" height="28" rx="14" fill="#EEF2EE" stroke="#CBD6CD" stroke-width="1"/>
+      <text x="213" y="354" fill="#536556">Obversion</text>
+
+      <rect x="272" y="336" width="118" height="28" rx="14" fill="#FBF5E2" stroke="#E5D399" stroke-width="1"/>
+      <text x="331" y="354" fill="#8E6E14">Contraposition</text>
+    </g>
+  </g>
+
+  <!-- Connector Arrow 1 -> 2 -->
+  <line x1="418" y1="210" x2="440" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrowBurg)"/>
+
+  <!-- ===================================================================
+       PANEL 2: Operator Grounding Gap (Structural vs. Surface Matching)
+       =================================================================== -->
+  <g>
+    <rect x="448" y="30" width="346" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <text x="470" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">02 · DIAGNOSIS</text>
+    <text x="470" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Operator Grounding Gap</text>
+
+    <!-- Input Premise Box -->
+    <rect x="470" y="98" width="302" height="54" rx="11" fill="#FDF8F3" stroke="#E4D7C7" stroke-width="1.3"/>
+    <text x="486" y="119" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B7A66" letter-spacing="1">PREMISE (A)</text>
+    <text x="486" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#2C2C2C">"All poets are logicians."</text>
+
+    <!-- Downward split arrow -->
+    <line x1="621" y1="152" x2="621" y2="170" stroke="#8B7A66" stroke-width="1.8"/>
+    <circle cx="621" cy="171" r="3" fill="#8B7A66"/>
+
+    <!-- Valid structural card -->
+    <rect x="470" y="182" width="302" height="76" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.4"/>
+    <text x="486" y="204" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556" letter-spacing="0.8">STRUCTURAL LOGIC · CONTRAPOSITION</text>
+    <text x="486" y="227" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#2C2C2C">"All non-logicians are non-poets."</text>
+    <text x="486" y="246" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#536556">Grounded negation + quantifier scope</text>
+    <circle cx="750" cy="220" r="13" fill="#5B6D5E"/>
+    <path d="M744.5 220 l3.5 3.8 7.5 -8.3" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Invalid surface-pattern card -->
+    <rect x="470" y="270" width="302" height="76" rx="12" fill="#FDF3F5" stroke="#E5BFC6" stroke-width="1.4"/>
+    <text x="486" y="292" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" letter-spacing="0.8">SURFACE MATCHING · ILLICIT CONVERSION</text>
+    <text x="486" y="315" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#2C2C2C">"All logicians are poets."</text>
+    <text x="486" y="334" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#8B2635">Systematic SoTA failure on quantifier flips</text>
+    <circle cx="750" cy="308" r="13" fill="#8B2635"/>
+    <path d="M745.5 303.5 l9 9 M754.5 303.5 l-9 9" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round"/>
+
+    <text x="621" y="372" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#6E6259" text-anchor="middle">Models oscillate between rule use &amp; surface heuristics</text>
+  </g>
+
+  <!-- Connector Arrow 2 -> 3 -->
+  <line x1="800" y1="210" x2="822" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrowBurg)"/>
+
+  <!-- ===================================================================
+       PANEL 3: Foundational Impact (Correlation & Mediation)
+       =================================================================== -->
+  <g>
+    <rect x="830" y="30" width="336" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <text x="852" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">03 · KEY FINDINGS</text>
+    <text x="852" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Foundational to Reasoning</text>
+
+    <!-- Correlation scatter plot area -->
+    <rect x="852" y="98" width="292" height="154" rx="12" fill="#FDF8F3" stroke="#E9DFD3" stroke-width="1.2"/>
+    <!-- Subtle gridlines -->
+    <g stroke="#EDE3D7" stroke-width="1">
+      <line x1="884" y1="132" x2="1126" y2="132"/>
+      <line x1="884" y1="166" x2="1126" y2="166"/>
+      <line x1="884" y1="200" x2="1126" y2="200"/>
+      <line x1="944" y1="112" x2="944" y2="226"/>
+      <line x1="1004" y1="112" x2="1004" y2="226"/>
+      <line x1="1064" y1="112" x2="1064" y2="226"/>
+    </g>
+    <!-- Axes -->
+    <line x1="884" y1="226" x2="1128" y2="226" stroke="#8B7A66" stroke-width="1.5"/>
+    <line x1="884" y1="226" x2="884" y2="110" stroke="#8B7A66" stroke-width="1.5"/>
+
+    <!-- Trendline & confidence ribbon -->
+    <polygon points="894,218 1118,125 1118,113 894,206" fill="#8B2635" opacity="0.10"/>
+    <line x1="894" y1="212" x2="1118" y2="119" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Model scatter points tightly tracking trendline -->
+    <g stroke="#FFFFFF" stroke-width="1.6">
+      <circle cx="904" cy="209" r="5" fill="#6B7B6E"/>
+      <circle cx="932" cy="195" r="5" fill="#6B7B6E"/>
+      <circle cx="964" cy="184" r="5" fill="#6B7B6E"/>
+      <circle cx="994" cy="168" r="5" fill="#C9A227"/>
+      <circle cx="1026" cy="158" r="5" fill="#C9A227"/>
+      <circle cx="1056" cy="143" r="5.5" fill="#8B2635"/>
+      <circle cx="1086" cy="133" r="5.5" fill="#8B2635"/>
+      <circle cx="1110" cy="121" r="6" fill="#8B2635"/>
+    </g>
+
+    <!-- Chart badge & axis labels -->
+    <rect x="894" y="110" width="84" height="24" rx="12" fill="#FFFFFF" stroke="#E3C3C9" stroke-width="1"/>
+    <text x="936" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#8B2635" text-anchor="middle">&#961; = 0.98</text>
+    <text x="1006" y="244" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">IIBench Accuracy</text>
+    <text x="869" y="168" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#6E6259" text-anchor="middle" transform="rotate(-90 869 168)">Reasoning</text>
+
+    <!-- Two KPI metric tiles -->
+    <rect x="852" y="268" width="140" height="96" rx="12" fill="#FDF3F5" stroke="#E5BFC6" stroke-width="1.2"/>
+    <text x="922" y="308" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#8B2635" text-anchor="middle">~40%</text>
+    <text x="922" y="332" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#5A5A5A" text-anchor="middle">Syllogistic</text>
+    <text x="922" y="348" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259" text-anchor="middle">effect mediated</text>
+
+    <rect x="1004" y="268" width="140" height="96" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.2"/>
+    <text x="1074" y="308" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#536556" text-anchor="middle">0.98</text>
+    <text x="1074" y="332" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#5A5A5A" text-anchor="middle">Rank correlation</text>
+    <text x="1074" y="348" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259" text-anchor="middle">across benchmarks</text>
   </g>
 </svg>

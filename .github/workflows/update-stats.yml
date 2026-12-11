@@ -30,6 +30,7 @@ jobs:
           BILIBILI_UID: '220871609'
           BILIBILI_SEASON_ID: '1560464'
           BILIBILI_FEATURED_BVID: 'BV18J3ezoEEj'
+          BILIBILI_TEYVAT_SEASON_ID: '9380015'
           SCHOLAR_ID: 'U_e6LikAAAAJ'
           # Optional: set this repository secret if Google Scholar starts
           # rate-limiting the runner. Without it the scraper is used alone.

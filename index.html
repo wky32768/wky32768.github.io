@@ -16,12 +16,14 @@
     <meta property="og:url" content="https://wky32768.github.io/">
     <meta property="og:title" content="Keyi Wang (王可逸) - M.Sc. Student at Fudan University">
     <meta property="og:description" content="M.Sc. student at Fudan University. Research on reasoning and evaluation in large language models.">
-    <meta property="og:image" content="https://wky32768.github.io/assets/keyiwang.jpg">
+    <meta property="og:image" content="https://wky32768.github.io/assets/og-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Keyi Wang (王可逸)">
-    <meta name="twitter:image" content="https://wky32768.github.io/assets/keyiwang.jpg">
+    <meta name="twitter:image" content="https://wky32768.github.io/assets/og-card.png">
     <meta name="twitter:description" content="M.Sc. student at Fudan University. Research on reasoning and evaluation in large language models.">
 
     <link rel="canonical" href="https://wky32768.github.io/">
@@ -29,15 +31,11 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <link rel="stylesheet" href="assets/styles-optimized.css?v=6ea0818f38">
-
-    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
-
-
     <link rel="stylesheet" href="assets/vendor/fonts.css">
-    <link rel="stylesheet" href="assets/home.css?v=ae60a65e85">
+    <link rel="stylesheet" href="assets/styles-optimized.css?v=20261211">
+    <link rel="stylesheet" href="assets/home.css?v=20261211">
     <script>
-        var pageLastModified = 'November 9, 2026';
+        var pageLastModified = 'December 11, 2026';
         (function () {
             try {
                 var t = localStorage.getItem('theme');
@@ -72,57 +70,88 @@
         ]
     }
     </script>
-    <link rel="stylesheet" href="assets/site-refinements.css?v=f27e71d617">
 </head>
 
 <body class="academic-home">
     <!-- Skip to main content for accessibility -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <div id="header-container"></div>
-    <div id="nav-container"></div>
+    <!-- component:header -->
+    <header role="banner">
+        <p class="site-title"><a href="index.html">Keyi Wang (王可逸)</a></p>
+        <p class="site-subtitle">M.Sc. Student · Fudan University</p>
+    </header>
+    <!-- /component:header -->
+    <!-- component:nav -->
+    <nav role="navigation" aria-label="Main navigation">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-controls="navSection" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-section" id="navSection" aria-label="Navigation menu">
+            <a href="index.html" class="active" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> About</a>
+            <a href="publications.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Publications</a>
+            <a href="internship.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Experience</a>
+            <details class="nav-dropdown">
+                <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> CV <svg class="icon icon-caret" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+                <div class="nav-dropdown-menu">
+                    <a href="assets/CV_Chinese.pdf" target="_blank" rel="noopener noreferrer">CV 中文 (PDF)</a>
+                    <a href="assets/CV_English.pdf" target="_blank" rel="noopener noreferrer">CV English (PDF)</a>
+                </div>
+            </details>
+            <a href="education.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Education</a>
+            <a href="awards.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg> Awards</a>
+            <a href="friends.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Friends</a>
+            <a href="interests.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Interests</a>
+        </div>
+    </nav>
+    <!-- /component:nav -->
 
     <main id="main-content">
         <section id="about" class="hero" aria-labelledby="about-heading">
-            <h2 id="about-heading" class="sr-only">About</h2>
             <div class="hero-grid">
                 <div class="hero-photo">
                     <div class="photo-wrapper">
                         <img src="assets/keyiwang.jpg" alt="Portrait photo of Keyi Wang" class="photo" width="800" height="1200" loading="eager">
                     </div>
                     <div class="social-links hero-social" role="list" aria-label="Social media links">
-                        <a href="mailto:wky32768@qq.com" class="social-link email" title="Send email" target="_blank" rel="noopener noreferrer" role="listitem">
-                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:wky32768@qq.com" class="social-link email" title="Send email" role="listitem">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                             <span class="sr-only">Email</span>
                         </a>
                         <a href="https://github.com/wky32768" class="social-link github" title="View GitHub profile" target="_blank" rel="noopener noreferrer" role="listitem">
-                            <i class="fab fa-github" aria-hidden="true"></i>
+                            <svg class="icon icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
                             <span class="sr-only">GitHub</span>
                         </a>
                         <a href="https://scholar.google.com/citations?hl=en&user=U_e6LikAAAAJ" class="social-link scholar" title="View Google Scholar profile" target="_blank" rel="noopener noreferrer" role="listitem">
-                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
                             <span class="sr-only">Google Scholar</span>
                         </a>
                         <a href="https://space.bilibili.com/220871609" class="social-link bilibili" title="View Bilibili channel" target="_blank" rel="noopener noreferrer" role="listitem">
-                            <i class="fab fa-bilibili" aria-hidden="true"></i>
+                            <svg class="icon icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z"/></svg>
                             <span class="sr-only">Bilibili</span>
                         </a>
                     </div>
                 </div>
                 <div class="hero-text">
                     <div class="hero-identity">
-                        <h2 class="hero-name">Keyi Wang <span lang="zh-CN">王可逸</span></h2>
-                        <p class="hero-eyebrow">M.Sc. student · Computer Science</p>
+                        <h1 id="about-heading" class="hero-name">Keyi Wang <span lang="zh-CN">王可逸</span></h1>
+                        <p class="hero-eyebrow">Knowledge Works Lab · LLM Reasoning &amp; Evaluation</p>
                     </div>
                     <div class="hero-bio">
-                        <p>I am a master's student at <a href="https://www.fudan.edu.cn/">Fudan University</a>, working in the <a href="http://kw.fudan.edu.cn/">Knowledge Works Lab</a> with <a href="http://kw.fudan.edu.cn/people/xiaoyanghua/">Prof. Yanghua Xiao</a>.</p>
+                        <p>I am a master's student at <a href="https://www.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">Fudan University</a>, working in the <a href="https://kw.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">Knowledge Works Lab</a> with <a href="https://kw.fudan.edu.cn/people/xiaoyanghua/" target="_blank" rel="noopener noreferrer">Prof. Yanghua Xiao</a>.</p>
                         <p>My research focuses on <strong>reasoning and evaluation in large language models</strong>, with broader interests in natural language processing and computational linguistics.</p>
-                        <p>I received my bachelor's degree from <a href="http://www.hdu.edu.cn/">Hangzhou Dianzi University</a>, where I was advised by <a href="https://scholar.google.com/citations?user=yidozyMAAAAJ&hl=en&oi=ao">Prof. Zhou Yu</a> and <a href="https://faculty.hdu.edu.cn/jsjxy/hxx/main.htm">Assoc. Prof. Xiaoxi Huang</a>. I also studied at <a href="https://www.hkr.se/">Kristianstad University</a>, Sweden, as an exchange student.</p>
+                        <p>I received my bachelor's degree from <a href="https://www.hdu.edu.cn/" target="_blank" rel="noopener noreferrer">Hangzhou Dianzi University</a>, where I was advised by <a href="https://scholar.google.com/citations?user=yidozyMAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer">Prof. Zhou Yu</a> and <a href="https://faculty.hdu.edu.cn/jsjxy/hxx/main.htm" target="_blank" rel="noopener noreferrer">Assoc. Prof. Xiaoxi Huang</a>. I also studied at <a href="https://www.hkr.se/" target="_blank" rel="noopener noreferrer">Kristianstad University</a>, Sweden, as an exchange student.</p>
                     </div>
                     <div class="hero-actions">
                         <a href="publications.html">Publications <span aria-hidden="true">→</span></a>
-                        <a href="assets/resume_cn_261008_v3.pdf" target="_blank" rel="noopener noreferrer">CV 中文</a>
-                        <a href="assets/EnglishCV.pdf" target="_blank" rel="noopener noreferrer">CV English</a>
+                        <a href="assets/CV_Chinese.pdf" target="_blank" rel="noopener noreferrer">CV 中文</a>
+                        <a href="assets/CV_English.pdf" target="_blank" rel="noopener noreferrer">CV English</a>
                         <a href="mailto:wky32768@qq.com">Email</a>
                     </div>
                 </div>
@@ -133,7 +162,7 @@
             <div class="section-heading-row"><h2 id="selected-heading">Selected Research</h2><a href="publications.html">All publications →</a></div>
             <div class="selected-research-list">
                 <article class="research-item">
-                    <a class="research-visual" href="publications.html#pub-immediate-inference" tabindex="-1" aria-hidden="true"><img src="assets/pub-immediate-inference.svg?v=6f38a38f34" alt="" width="1200" height="420" loading="lazy"></a>
+                    <a class="research-visual" href="publications.html#pub-immediate-inference" tabindex="-1" aria-hidden="true"><img src="assets/pub-immediate-inference.svg?v=20261211" alt="" width="1200" height="420" loading="lazy"></a>
                     <div class="research-copy">
                         <h3><a href="publications.html#pub-immediate-inference">Immediate Inference</a></h3>
                         <p>Evaluating foundational logical inference and its role in broader LLM reasoning.</p>
@@ -144,7 +173,7 @@
                     </div>
                 </article>
                 <article class="research-item">
-                    <a class="research-visual" href="publications.html#pub-inslogicbench" tabindex="-1" aria-hidden="true"><img src="assets/pub-inslogicbench.svg?v=402e5eac4a" alt="" width="1200" height="420" loading="lazy"></a>
+                    <a class="research-visual" href="publications.html#pub-inslogicbench" tabindex="-1" aria-hidden="true"><img src="assets/pub-inslogicbench.svg?v=20261211b" alt="" width="1200" height="420" loading="lazy"></a>
                     <div class="research-copy">
                         <h3><a href="publications.html#pub-inslogicbench">InsLogicBench</a></h3>
                         <p>Benchmarking decisions and their logical justifications in complex insurance claims.</p>
@@ -155,7 +184,7 @@
                     </div>
                 </article>
                 <article class="research-item">
-                    <a class="research-visual" href="publications.html#pub-measuring-the-unmeasurable" tabindex="-1" aria-hidden="true"><img src="assets/pub-aaai-cognitive.svg" alt="" width="1200" height="420" loading="lazy"></a>
+                    <a class="research-visual" href="publications.html#pub-measuring-the-unmeasurable" tabindex="-1" aria-hidden="true"><img src="assets/pub-aaai-cognitive.svg?v=20261211b" alt="" width="1200" height="420" loading="lazy"></a>
                     <div class="research-copy">
                         <h3><a href="publications.html#pub-measuring-the-unmeasurable">Measuring the Unmeasurable</a></h3>
                         <p>Quantifying the latent cognitive capabilities that surface-level benchmarks miss.</p>
@@ -185,7 +214,7 @@
                 </li>
                 <li class="news-item">
                     <time class="news-date" datetime="2025-09">Sep 2025</time>
-                    <div class="news-body">Started at <a href="https://www.fudan.edu.cn/" target="_blank" rel="noopener noreferrer"><strong>Fudan University</strong></a>: my <a href="education.html"><strong>M.Sc.</strong></a> in Computer Science, joining the <a href="http://kw.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">Knowledge Works Lab</a>.</div>
+                    <div class="news-body">Started at <a href="https://www.fudan.edu.cn/" target="_blank" rel="noopener noreferrer"><strong>Fudan University</strong></a>: my <a href="education.html"><strong>M.Sc.</strong></a> in Computer Science, joining the <a href="https://kw.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">Knowledge Works Lab</a>.</div>
                 </li>
             </ul>
         </section>
@@ -194,14 +223,14 @@
             <h2 id="skills-heading">Skills and Tools</h2>
             <div class="skills-grid">
                 <div class="skill-group">
-                    <h3><i class="fas fa-language" aria-hidden="true"></i> Languages</h3>
+                    <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg> Languages</h3>
                     <div class="interest-tags">
                         <span class="tag">Chinese — Native</span>
                         <span class="tag">English — C1 (IELTS 7.0)</span>
                     </div>
                 </div>
                 <div class="skill-group">
-                    <h3><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i> Tech Stack</h3>
+                    <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg> Tech Stack</h3>
                     <div class="interest-tags">
                         <span class="tag">C++</span>
                         <span class="tag">Python</span>
@@ -218,17 +247,22 @@
             <h2 id="contact-heading">Contact</h2>
             <div class="contact-info">
                 <ul class="contact-list">
-                    <li><i class="fas fa-envelope" aria-hidden="true"></i> Email: <a href="mailto:wky32768@qq.com">wky32768@qq.com</a></li>
-                    <li><i class="fab fa-github" aria-hidden="true"></i> GitHub: <a href="https://github.com/wky32768" target="_blank" rel="noopener noreferrer">wky32768</a></li>
-                    <li><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar: <a href="https://scholar.google.com/citations?hl=en&user=U_e6LikAAAAJ" target="_blank" rel="noopener noreferrer">Keyi Wang</a> <span class="stat-inline" data-stat-requires="scholar.citations">· <span data-stat="scholar.citations">38</span> citations</span></li>
-                    <li><i class="fab fa-bilibili" aria-hidden="true"></i> Bilibili: <a href="https://space.bilibili.com/220871609" target="_blank" rel="noopener noreferrer">語言雜談共同體</a> <span class="stat-inline" data-stat-requires="bilibili.follower">· <span data-stat="bilibili.follower">1,342</span> followers</span></li>
+                    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Email: <a href="mailto:wky32768@qq.com">wky32768@qq.com</a></li>
+                    <li><svg class="icon icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub: <a href="https://github.com/wky32768" target="_blank" rel="noopener noreferrer">wky32768</a></li>
+                    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Google Scholar: <a href="https://scholar.google.com/citations?hl=en&user=U_e6LikAAAAJ" target="_blank" rel="noopener noreferrer">Keyi Wang</a> <span class="stat-inline" data-stat-requires="scholar.citations">· <span data-stat="scholar.citations">38</span> citations</span></li>
+                    <li><svg class="icon icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z"/></svg> Bilibili: <a href="https://space.bilibili.com/220871609" target="_blank" rel="noopener noreferrer">語言雜談共同體</a> <span class="stat-inline" data-stat-requires="bilibili.follower">· <span data-stat="bilibili.follower">1,342</span> followers</span></li>
                 </ul>
             </div>
         </section>
     </main>
 
-    <div id="footer-container"></div>
-    <script src="components/load-components.js?v=b60bbebc26"></script>
+    <!-- component:footer -->
+    <footer>
+        <p>© <span id="footerYear">2026</span> Keyi Wang (王可逸) · <a href="mailto:wky32768@qq.com">Email</a></p>
+        <p class="last-modified">Content updated: <span id="lastModifiedDate"></span></p>
+    </footer>
+    <!-- /component:footer -->
+    <script src="components/load-components.js?v=20261211" defer></script>
     <script src="assets/stats.js" defer></script>
 </body>
 

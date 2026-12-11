@@ -1,95 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="An LLM recognises all three discourse-level constraints but breaks two of them during generation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Overview of Knowing but Not Doing (Findings of EMNLP 2026): explicit and implicit discourse-level constraints, the recognition-adherence gap in LLM generation, and gains from explicit structural objectives">
   <defs>
-    <linearGradient id="bgK" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgKD" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FDF8F3"/>
-      <stop offset="1" stop-color="#F1E7DA"/>
+      <stop offset="1" stop-color="#F2E7DA"/>
     </linearGradient>
-    <linearGradient id="sageK" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6B7B6E"/>
-      <stop offset="1" stop-color="#9AAF9F"/>
+    <linearGradient id="burgKD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B2635"/>
+      <stop offset="1" stop-color="#B13A4C"/>
     </linearGradient>
-    <linearGradient id="burgK" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#A63446"/>
-      <stop offset="1" stop-color="#8B2635"/>
+    <linearGradient id="sageKD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B6D5E"/>
+      <stop offset="1" stop-color="#7D9280"/>
     </linearGradient>
-    <filter id="softK" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="7" stdDeviation="11" flood-color="#8B7A66" flood-opacity="0.16"/>
+    <filter id="shKD" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#6B5844" flood-opacity="0.11"/>
     </filter>
+    <marker id="arrKD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B2635"/>
+    </marker>
   </defs>
 
-  <rect width="1200" height="420" rx="20" fill="url(#bgK)"/>
-  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="2"/>
-  <circle cx="1135" cy="45" r="86" fill="#8B2635" opacity="0.035"/>
-  <circle cx="65" cy="392" r="104" fill="#6B7B6E" opacity="0.045"/>
+  <rect width="1200" height="420" rx="20" fill="url(#bgKD)"/>
+  <rect x="10" y="10" width="1180" height="400" rx="14" fill="none" stroke="#E4D7C7" stroke-width="1.8"/>
+  <circle cx="1152" cy="44" r="88" fill="#8B2635" opacity="0.035"/>
+  <circle cx="46" cy="384" r="96" fill="#6B7B6E" opacity="0.04"/>
 
-  <!-- ===== LEFT: the specification — every constraint is recognised ===== -->
-  <rect x="60" y="86" width="440" height="248" rx="16" fill="#FFFFFF" filter="url(#softK)"/>
-  <rect x="60" y="86" width="440" height="248" rx="16" fill="none" stroke="#D9E2D9" stroke-width="2"/>
-  <text x="88" y="126" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="700" fill="#5A6B5E" letter-spacing="2">RECOGNITION</text>
-  <text x="472" y="126" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#6B7B6E" text-anchor="end">3 / 3</text>
-  <text x="88" y="150" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#8B7A66">discourse-level constraints, all identified</text>
-
+  <!-- PANEL 1: Discourse-Level Constraint Formulation -->
   <g>
-    <rect x="88" y="176" width="300" height="20" rx="10" fill="#6B7B6E" opacity="0.10"/>
-    <rect x="88" y="176" width="226" height="20" rx="10" fill="url(#sageK)" opacity="0.85"/>
-    <circle cx="418" cy="186" r="15" fill="#FFFFFF" stroke="#6B7B6E" stroke-width="3"/>
-    <path d="M410 186 l6 6 11 -13" fill="none" stroke="#6B7B6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="34" y="30" width="356" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shKD)"/>
+    <text x="56" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">01 · BENCHMARK</text>
+    <text x="56" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Discourse Constraints</text>
 
-    <rect x="88" y="226" width="300" height="20" rx="10" fill="#6B7B6E" opacity="0.10"/>
-    <rect x="88" y="226" width="258" height="20" rx="10" fill="url(#sageK)" opacity="0.85"/>
-    <circle cx="418" cy="236" r="15" fill="#FFFFFF" stroke="#6B7B6E" stroke-width="3"/>
-    <path d="M410 236 l6 6 11 -13" fill="none" stroke="#6B7B6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Surface vs Discourse comparison -->
+    <rect x="56" y="98" width="312" height="58" rx="10" fill="#FAF6F1" stroke="#E4D7C7" stroke-width="1.2"/>
+    <text x="72" y="119" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B7A66" letter-spacing="0.8">PRIOR FOCUS · SURFACE / SENTENCE</text>
+    <rect x="72" y="130" width="90" height="12" rx="6" fill="#DDD0C0"/>
+    <rect x="170" y="130" width="70" height="12" rx="6" fill="#DDD0C0"/>
+    <rect x="248" y="130" width="102" height="12" rx="6" fill="#DDD0C0"/>
 
-    <rect x="88" y="276" width="300" height="20" rx="10" fill="#6B7B6E" opacity="0.10"/>
-    <rect x="88" y="276" width="196" height="20" rx="10" fill="url(#sageK)" opacity="0.85"/>
-    <circle cx="418" cy="286" r="15" fill="#FFFFFF" stroke="#6B7B6E" stroke-width="3"/>
-    <path d="M410 286 l6 6 11 -13" fill="none" stroke="#6B7B6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Structured Discourse Span -->
+    <rect x="56" y="172" width="312" height="148" rx="12" fill="#FDF8F3" stroke="#D8C8B6" stroke-width="1.4"/>
+    <text x="72" y="194" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" letter-spacing="0.8">OUR FOCUS · GLOBAL STRUCTURE</text>
+
+    <!-- Linked multi-paragraph discourse nodes -->
+    <rect x="72" y="208" width="84" height="44" rx="8" fill="#FFFFFF" stroke="#5B6D5E" stroke-width="1.5"/>
+    <text x="114" y="227" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556" text-anchor="middle">Paragraph 1</text>
+    <text x="114" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#6E6259" text-anchor="middle">Setup</text>
+
+    <rect x="170" y="208" width="84" height="44" rx="8" fill="#FFFFFF" stroke="#8B2635" stroke-width="1.5"/>
+    <text x="212" y="227" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" text-anchor="middle">Paragraph 2</text>
+    <text x="212" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#6E6259" text-anchor="middle">Development</text>
+
+    <rect x="268" y="208" width="84" height="44" rx="8" fill="#FFFFFF" stroke="#C9A227" stroke-width="1.5"/>
+    <text x="310" y="227" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#9A7815" text-anchor="middle">Paragraph 3</text>
+    <text x="310" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#6E6259" text-anchor="middle">Resolution</text>
+
+    <!-- Global coherence arc spanning all 3 paragraphs -->
+    <path d="M114 256 C114 282, 310 282, 310 256" fill="none" stroke="#8B2635" stroke-width="2" stroke-dasharray="4 3"/>
+    <line x1="212" y1="252" x2="212" y2="275" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="3 3"/>
+    <rect x="128" y="284" width="168" height="24" rx="12" fill="#FFFFFF" stroke="#E3C3C9" stroke-width="1"/>
+    <text x="212" y="300" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8B2635" text-anchor="middle">Global Structural Integrity</text>
+
+    <!-- Two benchmark pills -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+      <rect x="56" y="338" width="148" height="28" rx="14" fill="#EEF2EE" stroke="#CBD6CD" stroke-width="1"/>
+      <text x="130" y="356" fill="#536556">Explicit Constraints</text>
+      <rect x="220" y="338" width="148" height="28" rx="14" fill="#F8ECEE" stroke="#E3C3C9" stroke-width="1"/>
+      <text x="294" y="356" fill="#8B2635">Implicit Constraints</text>
+    </g>
   </g>
 
-  <!-- ===== CENTRE: the model ===== -->
-  <g stroke="#8B2635" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.8">
-    <line x1="506" y1="210" x2="542" y2="210"/>
-    <polyline points="532,200 542,210 532,220"/>
-    <line x1="658" y1="210" x2="694" y2="210"/>
-    <polyline points="684,200 694,210 684,220"/>
-  </g>
-  <circle cx="600" cy="210" r="50" fill="#FFFFFF" stroke="url(#burgK)" stroke-width="4" filter="url(#softK)"/>
-  <text x="600" y="219" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#8B2635" text-anchor="middle">LLM</text>
-  <text x="600" y="286" font-family="'Source Sans 3', sans-serif" font-size="14" letter-spacing="1.5" fill="#8B7A66" text-anchor="middle">GENERATION</text>
+  <line x1="396" y1="210" x2="418" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrKD)"/>
 
-  <!-- ===== RIGHT: the output — only one constraint survives ===== -->
-  <rect x="700" y="86" width="440" height="248" rx="16" fill="#FFFFFF" filter="url(#softK)"/>
-  <rect x="700" y="86" width="440" height="248" rx="16" fill="none" stroke="#EBD9D2" stroke-width="2"/>
-  <text x="728" y="126" font-family="'Source Sans 3', sans-serif" font-size="19" font-weight="700" fill="#8B2635" letter-spacing="2">ADHERENCE</text>
-  <text x="1112" y="126" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#A63446" text-anchor="end">1 / 3</text>
-  <text x="728" y="150" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#8B7A66">generated text, structure broken</text>
-
+  <!-- PANEL 2: Recognition-Adherence Gap ("Knowing vs. Doing") -->
   <g>
-    <!-- kept -->
-    <rect x="728" y="176" width="300" height="20" rx="10" fill="#6B7B6E" opacity="0.10"/>
-    <rect x="728" y="176" width="226" height="20" rx="10" fill="url(#sageK)" opacity="0.85"/>
-    <circle cx="1058" cy="186" r="15" fill="#FFFFFF" stroke="#6B7B6E" stroke-width="3"/>
-    <path d="M1050 186 l6 6 11 -13" fill="none" stroke="#6B7B6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="426" y="30" width="378" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shKD)"/>
+    <text x="448" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">02 · CORE GAP</text>
+    <text x="448" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Knowing vs. Doing</text>
 
-    <!-- broken in the middle -->
-    <rect x="728" y="226" width="300" height="20" rx="10" fill="#8B2635" opacity="0.09"/>
-    <rect x="728" y="226" width="152" height="20" rx="10" fill="url(#burgK)" opacity="0.78"/>
-    <rect x="922" y="226" width="106" height="20" rx="10" fill="url(#burgK)" opacity="0.34"/>
-    <path d="M884 219 l10 8 -9 8 11 7" fill="none" stroke="#8B2635" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="1058" cy="236" r="15" fill="#FFFFFF" stroke="#A63446" stroke-width="3"/>
-    <path d="M1051 229 l14 14 m0 -14 l-14 14" fill="none" stroke="#A63446" stroke-width="3" stroke-linecap="round"/>
+    <!-- Recognition card -->
+    <rect x="448" y="100" width="334" height="96" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.4"/>
+    <text x="466" y="123" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#536556" letter-spacing="1">KNOWING · RECOGNITION</text>
+    <text x="764" y="123" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#536556" text-anchor="end">High</text>
+    <rect x="466" y="138" width="298" height="18" rx="9" fill="#DCE5DD"/>
+    <rect x="466" y="138" width="262" height="18" rx="9" fill="url(#sageKD)"/>
+    <text x="466" y="178" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#5A5A5A">Models accurately identify discourse rules</text>
 
-    <!-- drifted out of alignment -->
-    <rect x="728" y="276" width="300" height="20" rx="10" fill="#8B2635" opacity="0.09"/>
-    <rect x="728" y="276" width="164" height="20" rx="10" fill="url(#burgK)" opacity="0.78"/>
-    <path d="M892 286 q14 -18 28 -6" fill="none" stroke="#A63446" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round"/>
-    <rect x="922" y="288" width="106" height="20" rx="10" fill="url(#burgK)" opacity="0.34"/>
-    <circle cx="1058" cy="286" r="15" fill="#FFFFFF" stroke="#A63446" stroke-width="3"/>
-    <path d="M1051 279 l14 14 m0 -14 l-14 14" fill="none" stroke="#A63446" stroke-width="3" stroke-linecap="round"/>
+    <!-- Gap divider callout -->
+    <line x1="466" y1="214" x2="764" y2="214" stroke="#E0C56B" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <rect x="525" y="201" width="180" height="24" rx="12" fill="#FBF5E2" stroke="#E0C56B" stroke-width="1.2"/>
+    <text x="615" y="217" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#8E6E14" text-anchor="middle">RECOGNITION–ADHERENCE GAP</text>
+
+    <!-- Adherence card -->
+    <rect x="448" y="238" width="334" height="106" rx="12" fill="#FDF3F5" stroke="#E5BFC6" stroke-width="1.4"/>
+    <text x="466" y="261" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1">DOING · GENERATION ADHERENCE</text>
+    <text x="764" y="261" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#8B2635" text-anchor="end">Drops</text>
+    <rect x="466" y="276" width="298" height="18" rx="9" fill="#F1DCE0"/>
+    <rect x="466" y="276" width="114" height="18" rx="9" fill="url(#burgKD)"/>
+    <text x="466" y="314" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#5A5A5A">Drift &amp; structural breakdowns over long spans</text>
+    <text x="466" y="332" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#8B2635">Root cause: local token objective ≠ global structure</text>
+
+    <text x="615" y="372" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#6E6259" text-anchor="middle">Observed systematically across model scales</text>
   </g>
 
-  <!-- ===== caption ===== -->
-  <line x1="286" y1="368" x2="470" y2="368" stroke="#C9A227" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
-  <text x="600" y="375" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#8B2635" text-anchor="middle">recognised, but not followed</text>
-  <line x1="730" y1="368" x2="914" y2="368" stroke="#C9A227" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
+  <line x1="810" y1="210" x2="832" y2="210" stroke="#8B2635" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrKD)"/>
+
+  <!-- PANEL 3: Structural Objective Optimization -->
+  <g>
+    <rect x="840" y="30" width="326" height="360" rx="16" fill="#FFFFFF" stroke="#E4D7C7" stroke-width="1.5" filter="url(#shKD)"/>
+    <text x="862" y="58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" letter-spacing="1.6">03 · ALIGNMENT</text>
+    <text x="862" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#2C2C2C">Structural Objective</text>
+
+    <!-- Visual chart: Baseline vs Structure-Optimized -->
+    <rect x="862" y="100" width="282" height="168" rx="12" fill="#FDF8F3" stroke="#E9DFD3" stroke-width="1.2"/>
+    <line x1="890" y1="234" x2="1120" y2="234" stroke="#8B7A66" stroke-width="1.4"/>
+    <line x1="890" y1="150" x2="1120" y2="150" stroke="#EAE0D4" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="890" y1="192" x2="1120" y2="192" stroke="#EAE0D4" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Baseline bar -->
+    <rect x="922" y="176" width="58" height="58" rx="6" fill="#D4A3AB"/>
+    <text x="951" y="168" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#8B2635" text-anchor="middle">Baseline</text>
+    <text x="951" y="252" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#6E6259" text-anchor="middle">Standard SFT</text>
+
+    <!-- Curved lift arrow -->
+    <path d="M986 168 Q1016 122 1044 128" fill="none" stroke="#8B2635" stroke-width="2" marker-end="url(#arrKD)"/>
+
+    <!-- Structure-optimized bar -->
+    <rect x="1044" y="124" width="58" height="110" rx="6" fill="url(#sageKD)"/>
+    <text x="1073" y="116" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#536556" text-anchor="middle">Aligned</text>
+    <text x="1073" y="252" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#536556" font-weight="600" text-anchor="middle">+ Discourse Obj.</text>
+
+    <!-- Takeaway box -->
+    <rect x="862" y="284" width="282" height="84" rx="12" fill="#F4F8F4" stroke="#C5D4C7" stroke-width="1.2"/>
+    <text x="880" y="308" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#536556" letter-spacing="0.8">KEY TAKEAWAY</text>
+    <text x="880" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#2C2C2C">Explicitly optimizing discourse</text>
+    <text x="880" y="350" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#2C2C2C">structure closes the adherence gap.</text>
+  </g>
 </svg>
